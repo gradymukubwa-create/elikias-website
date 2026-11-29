@@ -1,0 +1,220 @@
+{
+  "title": "Elikianet | Toegang tot medisyne en die professionele netwerk van gesondheidsorg",
+  "description": "Elikianet help mense om die medisyne wat hulle nodig het by apteke naby hulle te vind, en bring gesondheidswerkers, studente en instellings saam in een professionele netwerk. Beskikbaar in die DR Kongo en die Verenigde State.",
+  "nav": [
+    "Missie",
+    "Apteke",
+    "Netwerk",
+    "Name It!",
+    "EcoPharm",
+    "Vir wie",
+    "Span",
+    "Kontak"
+  ],
+  "open_app": "Maak Elikianet oop",
+  "skip": "Gaan na inhoud",
+  "hero_eyebrow": "Toegang tot medisyne",
+  "hero_title": "Medisyne binne bereik.",
+  "hero_lead": "Elikianet help jou om die medisyne wat jy nodig het by apteke naby jou te vind, en bring gesondheidswerkers, studente en instellings saam in een professionele netwerk.",
+  "hero_cta": "Sluit by Elikianet aan",
+  "hero_cta2": "Wat ons doen",
+  "hero_caption": "Die Elikianet-aanmeldskerm, soos dit vandag lyk.",
+  "mission_eyebrow": "Ons missie",
+  "mission_title": "Beter gesondheidsorg begin met beter verbindings.",
+  "mission_body": "Om medisyne te vind, 'n apteek te laat groei, met kollegas te skakel of 'n loopbaan in gesondheidsorg te bou, behoort nie ingewikkeld te wees nie. Elikianet bring pasiënte, apteke, gesondheidswerkers, instellings en studente saam in een verbonde gesondheidsgemeenskap.",
+  "name_title": "Waarom “Elikianet”",
+  "name_body": "Elikia beteken hoop in Lingala. Elikianet bestaan om deure oop te maak, geleenthede te skep en medisyne en gesondheidsorg meer toeganklik te maak vir almal, oral.",
+  "tagline": "Jou gesondheid. Jou beroep. Jou gemeenskap. Een netwerk.",
+  "mission_note": "Elikianet is nie 'n kliniek nie. Ons bied nie konsultasies, diagnoses of behandeling nie. Ons werk is toegang tot medisyne en die professionele gemeenskap daarom.",
+  "ph_eyebrow": "Vir apteke en die mense wat hulle bedien",
+  "ph_title": "Vind die medisyne. Vind die apteek wat dit het.",
+  "ph_items": [
+    [
+      "Soek in verskeie apteke",
+      "Soek na een of meer medisyne en sien watter geverifieerde apteke dit in voorraad het."
+    ],
+    [
+      "Bespreek om af te haal",
+      "Stuur 'n afhaalversoek na die apteek en haal jou medisyne wanneer dit gereed is."
+    ],
+    [
+      "'n Werkruimte vir die apteek",
+      "Apteke bestuur hul voorraad, verkope, aanlynbestellings en boodskappe in PharmacySpace, met 'n eenvoudige kasregister."
+    ],
+    [
+      "Werk as 'n span",
+      "Apteekeienaars kan hul personeel nooi en kies watter afdelings elke persoon mag gebruik."
+    ]
+  ],
+  "ph_caption": "Die PharmacySpace-kasregister op 'n foon terwyl 'n verkoop aangeteken word. Demo-apteek en demo-syfers.",
+  "dir_title": "Waarheen ons op pad is",
+  "dir_body": "Ons bou die verbindings waarvan medisyne afhang: apteke met pasiënte, apteke met mekaar, apteke met hospitale en hospitale met mekaar. Wanneer medisyne op een plek opraak, moet die stelsel weet waar dit elders gevind kan word.",
+  "dir_links": [
+    "Apteek ↔ Pasiënt",
+    "Apteek ↔ Apteek",
+    "Apteek ↔ Farmaseutiese depot",
+    "Apteek ↔ Hospitaal",
+    "Hospitaal ↔ Hospitaal"
+  ],
+  "net_eyebrow": "Professionele netwerk",
+  "net_title": "'n Professionele netwerk vir almal wat in gesondheidsorg werk.",
+  "net_lead": "Op Elikianet ontmoet gesondheidswerkers, studente en instellings mekaar, deel hul werk en leer by mekaar, elkeen in sy of haar eie taal.",
+  "net_items": [
+    [
+      "Profiele en verifikasie",
+      "Professionele persone en instellings wys wie hulle is. Geverifieerde rekeninge dra 'n kenteken, sodat jy weet met wie jy praat."
+    ],
+    [
+      "Voer, snitte en bladsye",
+      "Deel plasings, foto's en kort video's. Hospitale, skole en organisasies kan hul eie bladsye bestuur."
+    ],
+    [
+      "Boodskappe",
+      "Praat direk met kollegas, apteke en instellings."
+    ],
+    [
+      "Jou taal",
+      "Elikianet werk in 16 tale: Engels, Frans, Swahili, Lingala, Amharies, Arabies, Afrikaans, Spaans, Portugees, Duits, Italiaans, Nederlands, Pools, Roemeens, Turks en Persies. Spaans en Portugees het elk twee weergawes, en meer Afrika-tale is op pad."
+    ]
+  ],
+  "pages_title": "Bladsye wat enigiemand kan besoek",
+  "pages_body": "Organisasies, skole en projekte bestuur hul eie bladsye. 'n Bladsy is openbaar: jy kan dit oopmaak en deurblaai, selfs sonder 'n rekening.",
+  "net_cap1": "Die amptelike Elikianet-bladsy.",
+  "net_cap2": "Die Name It!-bladsy, die tuiste van ons leerspeletjie.",
+  "visit_elikianet": "Besoek die Elikianet-bladsy",
+  "visit_nameit": "Besoek die Name It!-bladsy",
+  "learn_eyebrow": "Leer",
+  "learn_title": "Ook vir studente gebou.",
+  "nameit_tag": "Sien dit. Ken dit. Noem dit.",
+  "nameit_body": "Name It! is ons leerspeletjie vir studente in farmasie, geneeskunde en gesondheidswetenskappe. 'n Struktuur lig op en jy noem die naam. Begin met die bene van die skelet in 2D en 3D, en kompeteer dan teen jou klasmaats in vriendskaplike kompetisies.",
+  "nameit_points": [
+    "Leer stap vir stap: leer ken, oorskryf, wenk, onthou, toets",
+    "Antwoord deur te tik, te kies of te praat",
+    "Gratis wedlope met vriende en klasmaats, met 'n regstreekse ranglys"
+  ],
+  "nameit_caption": "Name It! in aksie, opgeneem binne Elikianet.",
+  "video_note": "Video · 30 sekondes · 1 MB",
+  "tap_sound": "Tik vir klank",
+  "learn_items": [
+    [
+      "Medisyne-inligting in jou taal",
+      "Inligtingsblaaie oor medisyne kan gelees word in die taal wat jy die beste verstaan."
+    ]
+  ],
+  "eco_eyebrow": "Ons inisiatiewe",
+  "eco_status": "In ontwikkeling",
+  "eco_sub": "Verantwoordelike bestuur van medisyne",
+  "eco_body": "Verstreke en ongebruikte medisyne is oral 'n stil probleem vir die omgewing en openbare gesondheid. EcoPharm is 'n Elikianet-inisiatief wat ons hulpmiddels vir apteke, professionele persone en leer gebruik om vermybare medisynevermorsing te help voorkom en te verseker dat onbruikbare medisyne veilig en gemagtig weggedoen word.",
+  "eco_items": [
+    [
+      "Voorkom vermorsing",
+      "Opvolging van vervaldatums en waarskuwings wat apteke en gesondheidsfasiliteite help om hul voorraad te gebruik voordat dit verval."
+    ],
+    [
+      "Volg die wegdoening",
+      "'n Eenvoudige digitale register om onbruikbare medisyne aan te meld en te volg tot by hul gemagtigde vernietiging."
+    ],
+    [
+      "Onderrig",
+      "Opleiding vir apteekpersoneel en studente, en duidelike leiding vir die publiek oor die veilige wegdoening van medisyne."
+    ],
+    [
+      "Verbind",
+      "Apteke, gesondheidsinstellings en gemagtigde vennote saambring rondom een deursigtige proses."
+    ]
+  ],
+  "eco_note": "EcoPharm is ontwerp om by plaaslike regulasies aan te pas, sodat dit in verskillende gesondheidstelsels kan werk.",
+  "who_eyebrow": "Vir wie",
+  "who_title": "Een netwerk vir alle gesondheidsorg.",
+  "who_everyone": "Almal",
+  "who_everyone_body": "Enigiemand wat medisyne soek, kan 'n standaardrekening skep om apteke te deursoek en die gesondheidstemme te volg wat hulle vertrou.",
+  "who_pro": "Gesondheidswerkers",
+  "who_stu": "Studente",
+  "who_inst": "Instellings",
+  "where_eyebrow": "Waar ons is",
+  "where_title": "Vandag beskikbaar in twee lande.",
+  "where_rows": [
+    [
+      "DR Kongo",
+      "Volledige platform"
+    ],
+    [
+      "Verenigde State",
+      "Professionele netwerk en Name It!"
+    ]
+  ],
+  "team_eyebrow": "Span",
+  "team_title": "Die mense agter Elikianet.",
+  "team": [
+    [
+      "Stigter",
+      "Apteker en PhD-student in Biomediese Ingenieurswese aan die University of Texas at Dallas, wat mikrofluïdiese tegnologieë gebruik om opkomende RNA-virusse te bestudeer en die diagnose van sepsis te verbeter."
+    ],
+    [
+      "Bestuurder van plaaslike implementering, Kinshasa",
+      "Fisikus, opgelei aan die Universiteit van Kinshasa. Lei die uitrol van Elikianet in die DR Kongo saam met apteke, gesondheidswerkers en instellings."
+    ]
+  ],
+  "credentials": "Geregistreerde apteker · CNOP nr. 2418/18",
+  "on_linkedin": "op LinkedIn",
+  "on_elikianet": "op Elikianet",
+  "contact_eyebrow": "Kontak",
+  "contact_title": "Praat met ons.",
+  "contacts": [
+    "Algemene ondersteuning",
+    "Grady Mukubwa, stigter",
+    "Eunice Ngomba, Kinshasa"
+  ],
+  "copy": "Kopieer",
+  "copied": "Gekopieer",
+  "qr_title": "Skandeer om Elikianet oop te maak",
+  "qr_body": "Rig jou foon se kamera op die kode.",
+  "footer_tag": "Medisyne binne bereik.",
+  "privacy": "Privaatheid",
+  "terms": "Bepalings",
+  "rights": "Alle regte voorbehou.",
+  "PROFESSIONALS": [
+    "Aptekers",
+    "Dokters",
+    "Verpleegkundiges",
+    "Tandartse",
+    "Vroedvroue",
+    "Fisioterapeute",
+    "Mediese laboratoriumwetenskaplikes",
+    "Geestesgesondheidswerkers",
+    "Openbare gesondheidswerkers",
+    "Dieetkundiges",
+    "Optometriste",
+    "Radiograwe",
+    "Arbeidsterapeute",
+    "Nooddienswerkers"
+  ],
+  "STUDENTS": [
+    "Farmasiestudente",
+    "Mediese studente",
+    "Verpleegstudente",
+    "Tandheelkundestudente",
+    "Vroedvrouestudente",
+    "Fisioterapiestudente",
+    "Studente in mediese laboratoriumwetenskap",
+    "Dieetkundestudente",
+    "Studente in openbare gesondheid",
+    "Voorgraadse mediese studente"
+  ],
+  "INSTITUTIONS": [
+    "Apteke",
+    "Farmaseutiese groothandelaars",
+    "Hospitale",
+    "Klinieke en gesondheidsentrums",
+    "Mediese laboratoriums",
+    "Diagnostiese en beeldingsentrums",
+    "Mediese praktyke",
+    "Tandheelkundige praktyke",
+    "Rehabilitasiesentrums",
+    "Geestesgesondheidsentrums",
+    "Kraamsentrums",
+    "Dialisesentrums",
+    "Bloedbanke",
+    "Openbare gesondheidsorganisasies en gesondheids-NRO's"
+  ]
+}

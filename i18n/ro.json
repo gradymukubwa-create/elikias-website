@@ -1,0 +1,220 @@
+{
+  "title": "Elikianet | Acces la medicamente și rețeaua profesională a sănătății",
+  "description": "Elikianet ajută oamenii să găsească medicamentele de care au nevoie în farmaciile din apropiere și reunește profesioniști din sănătate, studenți și instituții într-o singură rețea profesională. Disponibil în RD Congo și Statele Unite.",
+  "nav": [
+    "Misiune",
+    "Farmacii",
+    "Rețea",
+    "Name It!",
+    "EcoPharm",
+    "Pentru cine",
+    "Echipa",
+    "Contact"
+  ],
+  "open_app": "Deschide Elikianet",
+  "skip": "Salt la conținut",
+  "hero_eyebrow": "Acces la medicamente",
+  "hero_title": "Medicamente la îndemână.",
+  "hero_lead": "Elikianet te ajută să găsești medicamentele de care ai nevoie în farmaciile din apropiere și reunește profesioniști din sănătate, studenți și instituții într-o singură rețea profesională.",
+  "hero_cta": "Alătură-te Elikianet",
+  "hero_cta2": "Ce facem",
+  "hero_caption": "Ecranul de autentificare Elikianet, așa cum arată astăzi.",
+  "mission_eyebrow": "Misiunea noastră",
+  "mission_title": "O sănătate mai bună începe cu conexiuni mai bune.",
+  "mission_body": "Să găsești medicamente, să dezvolți o farmacie, să te conectezi cu colegii sau să-ți construiești o carieră în sănătate nu ar trebui să fie complicat. Elikianet reunește pacienți, farmacii, profesioniști din sănătate, instituții și studenți într-o singură comunitate conectată.",
+  "name_title": "De ce „Elikianet”",
+  "name_body": "Elikia înseamnă speranță în lingala. Elikianet vrea să deschidă uși, să creeze oportunități și să facă medicamentele și îngrijirea medicală mai accesibile pentru toți, oriunde.",
+  "tagline": "Sănătatea ta. Profesia ta. Comunitatea ta. O singură rețea.",
+  "mission_note": "Elikianet nu este o clinică. Nu oferim consultații, diagnostice sau tratamente. Munca noastră este accesul la medicamente și comunitatea profesională din jurul lui.",
+  "ph_eyebrow": "Pentru farmacii și oamenii pe care îi servesc",
+  "ph_title": "Găsește medicamentul. Găsește farmacia care îl are.",
+  "ph_items": [
+    [
+      "Caută în mai multe farmacii",
+      "Caută unul sau mai multe medicamente și vezi ce farmacii verificate le au în stoc."
+    ],
+    [
+      "Rezervă pentru ridicare",
+      "Trimite farmaciei o cerere de ridicare și ia-ți medicamentul când este gata."
+    ],
+    [
+      "Un spațiu de lucru pentru farmacie",
+      "Farmaciile își gestionează stocul, vânzările, comenzile online și mesajele din PharmacySpace, cu o casă de marcat simplă."
+    ],
+    [
+      "Lucrați în echipă",
+      "Proprietarii de farmacii își pot invita personalul și pot alege ce secțiuni poate folosi fiecare persoană."
+    ]
+  ],
+  "ph_caption": "Casa de marcat PharmacySpace pe un telefon, înregistrând o vânzare. Farmacie și cifre demonstrative.",
+  "dir_title": "Încotro ne îndreptăm",
+  "dir_body": "Construim legăturile de care depind medicamentele: farmacii cu pacienți, farmacii între ele, farmacii cu spitale și spitale între ele. Când un medicament se termină într-un loc, sistemul ar trebui să știe unde altundeva poate fi găsit.",
+  "dir_links": [
+    "Farmacie ↔ Pacient",
+    "Farmacie ↔ Farmacie",
+    "Farmacie ↔ Depozit farmaceutic",
+    "Farmacie ↔ Spital",
+    "Spital ↔ Spital"
+  ],
+  "net_eyebrow": "Rețea profesională",
+  "net_title": "O rețea profesională pentru toți cei care lucrează în sănătate.",
+  "net_lead": "Pe Elikianet, profesioniștii din sănătate, studenții și instituțiile se întâlnesc, își împărtășesc munca și învață unii de la alții, fiecare în limba sa.",
+  "net_items": [
+    [
+      "Profiluri și verificare",
+      "Profesioniștii și instituțiile arată cine sunt. Conturile verificate au o insignă, ca să știi cu cine vorbești."
+    ],
+    [
+      "Flux, clipuri și pagini",
+      "Distribuie postări, fotografii și videoclipuri scurte. Spitalele, școlile și organizațiile își pot gestiona propriile pagini."
+    ],
+    [
+      "Mesaje",
+      "Vorbește direct cu colegi, farmacii și instituții."
+    ],
+    [
+      "Limba ta",
+      "Elikianet funcționează în 16 limbi: engleză, franceză, swahili, lingala, amharică, arabă, afrikaans, spaniolă, portugheză, germană, italiană, neerlandeză, poloneză, română, turcă și persană. Spaniola și portugheza au câte două variante, iar alte limbi africane urmează."
+    ]
+  ],
+  "pages_title": "Pagini pe care oricine le poate vizita",
+  "pages_body": "Organizațiile, școlile și proiectele își gestionează propriile pagini. O pagină este publică: o poți deschide și explora chiar și fără cont.",
+  "net_cap1": "Pagina oficială Elikianet.",
+  "net_cap2": "Pagina Name It!, casa jocului nostru educativ.",
+  "visit_elikianet": "Vizitează pagina Elikianet",
+  "visit_nameit": "Vizitează pagina Name It!",
+  "learn_eyebrow": "Învățare",
+  "learn_title": "Gândit și pentru studenți.",
+  "nameit_tag": "Vezi. Știi. Numește.",
+  "nameit_body": "Name It! este jocul nostru educativ pentru studenții la farmacie, medicină și științele sănătății. O structură se luminează, iar tu îi spui numele. Începe cu oasele scheletului în 2D și 3D, apoi întrece-te cu colegii în concursuri prietenoase.",
+  "nameit_points": [
+    "Învață pas cu pas: cunoaște, copiază, indiciu, amintește-ți, test",
+    "Răspunde scriind, alegând sau vorbind",
+    "Curse gratuite cu prieteni și colegi, cu clasament în direct"
+  ],
+  "nameit_caption": "Name It! în acțiune, înregistrat în Elikianet.",
+  "video_note": "Video · 30 de secunde · 1 MB",
+  "tap_sound": "Atinge pentru sunet",
+  "learn_items": [
+    [
+      "Prospecte în limba ta",
+      "Fișele informative despre medicamente pot fi citite în limba pe care o înțelegi cel mai bine."
+    ]
+  ],
+  "eco_eyebrow": "Inițiativele noastre",
+  "eco_status": "În dezvoltare",
+  "eco_sub": "Gestionarea responsabilă a medicamentelor",
+  "eco_body": "Medicamentele expirate și nefolosite sunt peste tot o problemă tăcută pentru mediu și sănătatea publică. EcoPharm este o inițiativă Elikianet care folosește instrumentele noastre pentru farmacii, profesioniști și învățare pentru a ajuta la evitarea risipei de medicamente care poate fi prevenită și pentru a se asigura că medicamentele neutilizabile ajung la o eliminare sigură și autorizată.",
+  "eco_items": [
+    [
+      "Prevenirea risipei",
+      "Urmărirea datelor de expirare și alerte care ajută farmaciile și unitățile sanitare să-și folosească stocul înainte să expire."
+    ],
+    [
+      "Urmărirea eliminării",
+      "Un registru digital simplu pentru declararea medicamentelor neutilizabile și urmărirea lor până la distrugerea autorizată."
+    ],
+    [
+      "Educare",
+      "Instruire pentru personalul farmaciilor și studenți și îndrumări clare pentru public despre eliminarea sigură a medicamentelor."
+    ],
+    [
+      "Conectare",
+      "Reunirea farmaciilor, a instituțiilor de sănătate și a partenerilor autorizați în jurul unui singur proces transparent."
+    ]
+  ],
+  "eco_note": "EcoPharm este gândit să se adapteze reglementărilor locale, pentru a putea funcționa în sisteme de sănătate diferite.",
+  "who_eyebrow": "Pentru cine",
+  "who_title": "O singură rețea pentru întreaga sănătate.",
+  "who_everyone": "Toată lumea",
+  "who_everyone_body": "Oricine caută un medicament își poate crea un cont standard pentru a căuta în farmacii și a urmări vocile din sănătate în care are încredere.",
+  "who_pro": "Profesioniști din sănătate",
+  "who_stu": "Studenți",
+  "who_inst": "Instituții",
+  "where_eyebrow": "Unde suntem",
+  "where_title": "Disponibil astăzi în două țări.",
+  "where_rows": [
+    [
+      "RD Congo",
+      "Platforma completă"
+    ],
+    [
+      "Statele Unite",
+      "Rețeaua profesională și Name It!"
+    ]
+  ],
+  "team_eyebrow": "Echipa",
+  "team_title": "Oamenii din spatele Elikianet.",
+  "team": [
+    [
+      "Fondator",
+      "Farmacist și doctorand în Inginerie Biomedicală la University of Texas at Dallas, unde folosește tehnologii microfluidice pentru a studia virusurile ARN emergente și pentru a îmbunătăți diagnosticul sepsisului."
+    ],
+    [
+      "Manager de implementare locală, Kinshasa",
+      "Fiziciană formată la Universitatea din Kinshasa. Conduce lansarea Elikianet în RD Congo împreună cu farmacii, profesioniști din sănătate și instituții."
+    ]
+  ],
+  "credentials": "Farmacist înregistrat · CNOP nr. 2418/18",
+  "on_linkedin": "pe LinkedIn",
+  "on_elikianet": "pe Elikianet",
+  "contact_eyebrow": "Contact",
+  "contact_title": "Vorbește cu noi.",
+  "contacts": [
+    "Asistență generală",
+    "Grady Mukubwa, fondator",
+    "Eunice Ngomba, Kinshasa"
+  ],
+  "copy": "Copiază",
+  "copied": "Copiat",
+  "qr_title": "Scanează pentru a deschide Elikianet",
+  "qr_body": "Îndreaptă camera telefonului spre cod.",
+  "footer_tag": "Medicamente la îndemână.",
+  "privacy": "Confidențialitate",
+  "terms": "Termeni",
+  "rights": "Toate drepturile rezervate.",
+  "PROFESSIONALS": [
+    "Farmaciști",
+    "Medici",
+    "Asistenți medicali",
+    "Medici dentiști",
+    "Moașe",
+    "Fizioterapeuți",
+    "Specialiști de laborator clinic",
+    "Specialiști în sănătate mintală",
+    "Specialiști în sănătate publică",
+    "Nutriționiști și dieteticieni",
+    "Optometriști",
+    "Specialiști în imagistică medicală",
+    "Terapeuți ocupaționali",
+    "Specialiști în medicină de urgență"
+  ],
+  "STUDENTS": [
+    "Studenți la farmacie",
+    "Studenți la medicină",
+    "Studenți la asistență medicală",
+    "Studenți la medicină dentară",
+    "Studenți la moașe",
+    "Studenți la fizioterapie",
+    "Studenți la laborator clinic",
+    "Studenți la nutriție și dietetică",
+    "Studenți la sănătate publică",
+    "Studenți în anul pregătitor pentru medicină"
+  ],
+  "INSTITUTIONS": [
+    "Farmacii",
+    "Depozite farmaceutice",
+    "Spitale",
+    "Clinici și centre de sănătate",
+    "Laboratoare medicale",
+    "Centre de diagnostic și imagistică",
+    "Cabinete medicale",
+    "Cabinete stomatologice",
+    "Centre de recuperare",
+    "Centre de sănătate mintală",
+    "Maternități",
+    "Centre de dializă",
+    "Centre de transfuzie sanguină",
+    "Organizații de sănătate publică și ONG-uri de sănătate"
+  ]
+}

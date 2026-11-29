@@ -1,0 +1,220 @@
+{
+  "title": "Elikianet | Dostęp do leków i sieć zawodowa ochrony zdrowia",
+  "description": "Elikianet pomaga ludziom znaleźć potrzebne leki w pobliskich aptekach i łączy pracowników ochrony zdrowia, studentów i instytucje w jednej sieci zawodowej. Dostępne w DR Konga i w Stanach Zjednoczonych.",
+  "nav": [
+    "Misja",
+    "Apteki",
+    "Sieć",
+    "Name It!",
+    "EcoPharm",
+    "Dla kogo",
+    "Zespół",
+    "Kontakt"
+  ],
+  "open_app": "Otwórz Elikianet",
+  "skip": "Przejdź do treści",
+  "hero_eyebrow": "Dostęp do leków",
+  "hero_title": "Leki w zasięgu ręki.",
+  "hero_lead": "Elikianet pomaga ci znaleźć potrzebne leki w pobliskich aptekach i łączy pracowników ochrony zdrowia, studentów i instytucje w jednej sieci zawodowej.",
+  "hero_cta": "Dołącz do Elikianet",
+  "hero_cta2": "Co robimy",
+  "hero_caption": "Ekran logowania Elikianet, tak jak wygląda dziś.",
+  "mission_eyebrow": "Nasza misja",
+  "mission_title": "Lepsze zdrowie zaczyna się od lepszych połączeń.",
+  "mission_body": "Znalezienie leków, rozwój apteki, kontakt ze współpracownikami czy budowanie kariery w ochronie zdrowia nie powinny być skomplikowane. Elikianet łączy pacjentów, apteki, pracowników ochrony zdrowia, instytucje i studentów w jedną połączoną społeczność zdrowia.",
+  "name_title": "Dlaczego „Elikianet”",
+  "name_body": "Elikia oznacza nadzieję w języku lingala. Elikianet ma otwierać drzwi, tworzyć możliwości i sprawiać, by leki i opieka zdrowotna były bardziej dostępne dla wszystkich i wszędzie.",
+  "tagline": "Twoje zdrowie. Twój zawód. Twoja społeczność. Jedna sieć.",
+  "mission_note": "Elikianet nie jest przychodnią. Nie udzielamy porad, nie stawiamy diagnoz i nie leczymy. Naszą pracą jest dostęp do leków i społeczność zawodowa wokół niego.",
+  "ph_eyebrow": "Dla aptek i ludzi, którym służą",
+  "ph_title": "Znajdź lek. Znajdź aptekę, która go ma.",
+  "ph_items": [
+    [
+      "Szukaj w wielu aptekach",
+      "Wyszukaj jeden lub kilka leków i zobacz, które zweryfikowane apteki mają je na stanie."
+    ],
+    [
+      "Zarezerwuj do odbioru",
+      "Wyślij do apteki prośbę o odbiór i odbierz lek, gdy będzie gotowy."
+    ],
+    [
+      "Przestrzeń robocza apteki",
+      "Apteki zarządzają stanem magazynu, sprzedażą, zamówieniami online i wiadomościami w PharmacySpace, przy prostej kasie."
+    ],
+    [
+      "Praca zespołowa",
+      "Właściciele aptek mogą zaprosić swój personel i wybrać, z których sekcji może korzystać każda osoba."
+    ]
+  ],
+  "ph_caption": "Kasa PharmacySpace na telefonie podczas rejestrowania sprzedaży. Apteka i liczby demonstracyjne.",
+  "dir_title": "Dokąd zmierzamy",
+  "dir_body": "Budujemy połączenia, od których zależą leki: apteki z pacjentami, apteki między sobą, apteki ze szpitalami i szpitale między sobą. Gdy lek skończy się w jednym miejscu, system powinien wiedzieć, gdzie jeszcze można go znaleźć.",
+  "dir_links": [
+    "Apteka ↔ Pacjent",
+    "Apteka ↔ Apteka",
+    "Apteka ↔ Hurtownia farmaceutyczna",
+    "Apteka ↔ Szpital",
+    "Szpital ↔ Szpital"
+  ],
+  "net_eyebrow": "Sieć zawodowa",
+  "net_title": "Sieć zawodowa dla wszystkich, którzy pracują w ochronie zdrowia.",
+  "net_lead": "Na Elikianet pracownicy ochrony zdrowia, studenci i instytucje spotykają się, dzielą swoją pracą i uczą się od siebie nawzajem, każdy we własnym języku.",
+  "net_items": [
+    [
+      "Profile i weryfikacja",
+      "Specjaliści i instytucje pokazują, kim są. Zweryfikowane konta mają odznakę, więc wiesz, z kim rozmawiasz."
+    ],
+    [
+      "Aktualności, klipy i strony",
+      "Udostępniaj posty, zdjęcia i krótkie filmy. Szpitale, szkoły i organizacje mogą prowadzić własne strony."
+    ],
+    [
+      "Wiadomości",
+      "Rozmawiaj bezpośrednio ze współpracownikami, aptekami i instytucjami."
+    ],
+    [
+      "Twój język",
+      "Elikianet działa w 16 językach: angielskim, francuskim, suahili, lingala, amharskim, arabskim, afrikaans, hiszpańskim, portugalskim, niemieckim, włoskim, niderlandzkim, polskim, rumuńskim, tureckim i perskim. Hiszpański i portugalski mają po dwie wersje, a kolejne języki afrykańskie są w drodze."
+    ]
+  ],
+  "pages_title": "Strony, które każdy może odwiedzić",
+  "pages_body": "Organizacje, szkoły i projekty prowadzą własne strony. Strona jest publiczna: możesz ją otworzyć i przeglądać nawet bez konta.",
+  "net_cap1": "Oficjalna strona Elikianet.",
+  "net_cap2": "Strona Name It!, dom naszej gry edukacyjnej.",
+  "visit_elikianet": "Odwiedź stronę Elikianet",
+  "visit_nameit": "Odwiedź stronę Name It!",
+  "learn_eyebrow": "Nauka",
+  "learn_title": "Stworzone także dla studentów.",
+  "nameit_tag": "Zobacz. Poznaj. Nazwij.",
+  "nameit_body": "Name It! to nasza gra edukacyjna dla studentów farmacji, medycyny i nauk o zdrowiu. Struktura się podświetla, a ty podajesz jej nazwę. Zacznij od kości szkieletu w 2D i 3D, a potem rywalizuj ze znajomymi z roku w przyjaznych zawodach.",
+  "nameit_points": [
+    "Ucz się krok po kroku: poznaj, przepisz, podpowiedź, przypomnij, test",
+    "Odpowiadaj, pisząc, wybierając lub mówiąc",
+    "Darmowe wyścigi ze znajomymi i kolegami z roku, z rankingiem na żywo"
+  ],
+  "nameit_caption": "Name It! w akcji, nagrane w Elikianet.",
+  "video_note": "Wideo · 30 sekund · 1 MB",
+  "tap_sound": "Dotknij, aby włączyć dźwięk",
+  "learn_items": [
+    [
+      "Ulotki leków w twoim języku",
+      "Ulotki informacyjne o lekach można czytać w języku, który rozumiesz najlepiej."
+    ]
+  ],
+  "eco_eyebrow": "Nasze inicjatywy",
+  "eco_status": "W przygotowaniu",
+  "eco_sub": "Odpowiedzialne gospodarowanie lekami",
+  "eco_body": "Przeterminowane i niewykorzystane leki to wszędzie cichy problem dla środowiska i zdrowia publicznego. EcoPharm to inicjatywa Elikianet, która wykorzystuje nasze narzędzia dla aptek, specjalistów i nauki, aby pomóc unikać możliwego do uniknięcia marnowania leków i zapewnić, że leki nienadające się do użytku trafiają do bezpiecznej i autoryzowanej utylizacji.",
+  "eco_items": [
+    [
+      "Zapobiegać marnowaniu",
+      "Śledzenie dat ważności i powiadomienia, które pomagają aptekom i placówkom zdrowia zużyć zapasy przed upływem terminu."
+    ],
+    [
+      "Śledzić utylizację",
+      "Prosty rejestr cyfrowy do zgłaszania leków nienadających się do użytku i śledzenia ich aż do autoryzowanego zniszczenia."
+    ],
+    [
+      "Edukować",
+      "Szkolenia dla personelu aptek i studentów oraz jasne wskazówki dla społeczeństwa, jak bezpiecznie pozbywać się leków."
+    ],
+    [
+      "Łączyć",
+      "Skupienie aptek, instytucji ochrony zdrowia i autoryzowanych partnerów wokół jednego przejrzystego procesu."
+    ]
+  ],
+  "eco_note": "EcoPharm zaprojektowano tak, by dostosowywał się do lokalnych przepisów i mógł działać w różnych systemach ochrony zdrowia.",
+  "who_eyebrow": "Dla kogo",
+  "who_title": "Jedna sieć dla całej ochrony zdrowia.",
+  "who_everyone": "Wszyscy",
+  "who_everyone_body": "Każdy, kto szuka leku, może założyć standardowe konto, aby przeszukiwać apteki i obserwować głosy ze świata zdrowia, którym ufa.",
+  "who_pro": "Pracownicy ochrony zdrowia",
+  "who_stu": "Studenci",
+  "who_inst": "Instytucje",
+  "where_eyebrow": "Gdzie jesteśmy",
+  "where_title": "Dostępne dziś w dwóch krajach.",
+  "where_rows": [
+    [
+      "DR Konga",
+      "Pełna platforma"
+    ],
+    [
+      "Stany Zjednoczone",
+      "Sieć zawodowa i Name It!"
+    ]
+  ],
+  "team_eyebrow": "Zespół",
+  "team_title": "Ludzie stojący za Elikianet.",
+  "team": [
+    [
+      "Założyciel",
+      "Farmaceuta i doktorant inżynierii biomedycznej na University of Texas at Dallas, gdzie wykorzystuje technologie mikroprzepływowe do badania nowo pojawiających się wirusów RNA i poprawy diagnostyki sepsy."
+    ],
+    [
+      "Kierowniczka wdrożenia lokalnego, Kinszasa",
+      "Fizyczka, absolwentka Uniwersytetu w Kinszasie. Kieruje wdrażaniem Elikianet w DR Konga wraz z aptekami, pracownikami ochrony zdrowia i instytucjami."
+    ]
+  ],
+  "credentials": "Farmaceuta z prawem wykonywania zawodu · CNOP nr 2418/18",
+  "on_linkedin": "na LinkedIn",
+  "on_elikianet": "na Elikianet",
+  "contact_eyebrow": "Kontakt",
+  "contact_title": "Porozmawiaj z nami.",
+  "contacts": [
+    "Pomoc ogólna",
+    "Grady Mukubwa, założyciel",
+    "Eunice Ngomba, Kinszasa"
+  ],
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "qr_title": "Zeskanuj, aby otworzyć Elikianet",
+  "qr_body": "Skieruj aparat telefonu na kod.",
+  "footer_tag": "Leki w zasięgu ręki.",
+  "privacy": "Prywatność",
+  "terms": "Regulamin",
+  "rights": "Wszelkie prawa zastrzeżone.",
+  "PROFESSIONALS": [
+    "Farmaceuci",
+    "Lekarze",
+    "Pielęgniarki i pielęgniarze",
+    "Lekarze dentyści",
+    "Położne",
+    "Fizjoterapeuci",
+    "Diagności laboratoryjni",
+    "Specjaliści zdrowia psychicznego",
+    "Specjaliści zdrowia publicznego",
+    "Dietetycy",
+    "Optometryści",
+    "Specjaliści diagnostyki obrazowej",
+    "Terapeuci zajęciowi",
+    "Ratownicy i specjaliści medycyny ratunkowej"
+  ],
+  "STUDENTS": [
+    "Studenci farmacji",
+    "Studenci medycyny",
+    "Studenci pielęgniarstwa",
+    "Studenci stomatologii",
+    "Studenci położnictwa",
+    "Studenci fizjoterapii",
+    "Studenci analityki medycznej",
+    "Studenci dietetyki",
+    "Studenci zdrowia publicznego",
+    "Kandydaci na studia medyczne"
+  ],
+  "INSTITUTIONS": [
+    "Apteki",
+    "Hurtownie farmaceutyczne",
+    "Szpitale",
+    "Przychodnie i ośrodki zdrowia",
+    "Laboratoria medyczne",
+    "Ośrodki diagnostyki obrazowej",
+    "Gabinety lekarskie",
+    "Gabinety stomatologiczne",
+    "Ośrodki rehabilitacji",
+    "Ośrodki zdrowia psychicznego",
+    "Oddziały i domy porodowe",
+    "Stacje dializ",
+    "Banki krwi",
+    "Organizacje zdrowia publicznego i organizacje pozarządowe w ochronie zdrowia"
+  ]
+}

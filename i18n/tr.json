@@ -1,0 +1,220 @@
+{
+  "title": "Elikianet | İlaca erişim ve sağlığın profesyonel ağı",
+  "description": "Elikianet, insanların ihtiyaç duydukları ilaçları yakınlarındaki eczanelerde bulmalarına yardımcı olur ve sağlık profesyonellerini, öğrencileri ve kurumları tek bir profesyonel ağda bir araya getirir. Kongo DC ve Amerika Birleşik Devletleri'nde kullanılabilir.",
+  "nav": [
+    "Misyon",
+    "Eczaneler",
+    "Ağ",
+    "Name It!",
+    "EcoPharm",
+    "Kimler için",
+    "Ekip",
+    "İletişim"
+  ],
+  "open_app": "Elikianet'i aç",
+  "skip": "İçeriğe geç",
+  "hero_eyebrow": "İlaca erişim",
+  "hero_title": "İlaç elinizin altında.",
+  "hero_lead": "Elikianet, ihtiyacın olan ilaçları yakınındaki eczanelerde bulmana yardımcı olur ve sağlık profesyonellerini, öğrencileri ve kurumları tek bir profesyonel ağda bir araya getirir.",
+  "hero_cta": "Elikianet'e katıl",
+  "hero_cta2": "Ne yapıyoruz",
+  "hero_caption": "Elikianet giriş ekranı, bugünkü haliyle.",
+  "mission_eyebrow": "Misyonumuz",
+  "mission_title": "Daha iyi sağlık, daha iyi bağlantılarla başlar.",
+  "mission_body": "İlaç bulmak, bir eczaneyi büyütmek, meslektaşlarla bağlantı kurmak ya da sağlıkta kariyer yapmak karmaşık olmamalı. Elikianet hastaları, eczaneleri, sağlık profesyonellerini, kurumları ve öğrencileri tek bir bağlantılı sağlık topluluğunda buluşturur.",
+  "name_title": "Neden “Elikianet”",
+  "name_body": "Elikia, Lingala dilinde umut demektir. Elikianet kapılar açmak, fırsatlar yaratmak ve ilacı ve sağlık hizmetini herkes için, her yerde daha erişilebilir kılmak için var.",
+  "tagline": "Sağlığın. Mesleğin. Topluluğun. Tek bir ağ.",
+  "mission_note": "Elikianet bir klinik değildir. Muayene, teşhis veya tedavi sunmayız. İşimiz ilaca erişim ve onun etrafındaki profesyonel topluluktur.",
+  "ph_eyebrow": "Eczaneler ve hizmet ettikleri insanlar için",
+  "ph_title": "İlacı bul. Onu bulunduran eczaneyi bul.",
+  "ph_items": [
+    [
+      "Birçok eczanede ara",
+      "Bir veya birkaç ilacı ara ve hangi doğrulanmış eczanelerin stokta bulundurduğunu gör."
+    ],
+    [
+      "Teslim almak için ayırt",
+      "Eczaneye bir teslim alma isteği gönder ve ilacın hazır olduğunda gidip al."
+    ],
+    [
+      "Eczane için bir çalışma alanı",
+      "Eczaneler stoklarını, satışlarını, çevrimiçi siparişlerini ve mesajlarını basit bir kasa ile PharmacySpace üzerinden yönetir."
+    ],
+    [
+      "Ekip olarak çalışın",
+      "Eczane sahipleri çalışanlarını davet edebilir ve her kişinin hangi bölümleri kullanabileceğini seçebilir."
+    ]
+  ],
+  "ph_caption": "Telefonda bir satışı kaydeden PharmacySpace kasası. Demo eczane ve demo rakamlar.",
+  "dir_title": "Nereye gidiyoruz",
+  "dir_body": "İlacın bağlı olduğu bağlantıları kuruyoruz: eczaneler ve hastalar, eczaneler kendi aralarında, eczaneler ve hastaneler, hastaneler kendi aralarında. Bir yerde ilaç tükendiğinde, sistem onun başka nerede bulunabileceğini bilmeli.",
+  "dir_links": [
+    "Eczane ↔ Hasta",
+    "Eczane ↔ Eczane",
+    "Eczane ↔ Ecza deposu",
+    "Eczane ↔ Hastane",
+    "Hastane ↔ Hastane"
+  ],
+  "net_eyebrow": "Profesyonel ağ",
+  "net_title": "Sağlıkta çalışan herkes için profesyonel bir ağ.",
+  "net_lead": "Elikianet'te sağlık profesyonelleri, öğrenciler ve kurumlar buluşur, çalışmalarını paylaşır ve birbirlerinden öğrenir; herkes kendi dilinde.",
+  "net_items": [
+    [
+      "Profiller ve doğrulama",
+      "Profesyoneller ve kurumlar kim olduklarını gösterir. Doğrulanmış hesaplarda bir rozet bulunur, böylece kiminle konuştuğunu bilirsin."
+    ],
+    [
+      "Akış, klipler ve sayfalar",
+      "Gönderiler, fotoğraflar ve kısa videolar paylaş. Hastaneler, okullar ve kuruluşlar kendi sayfalarını yönetebilir."
+    ],
+    [
+      "Mesajlar",
+      "Meslektaşlarla, eczanelerle ve kurumlarla doğrudan konuş."
+    ],
+    [
+      "Senin dilin",
+      "Elikianet 16 dilde çalışır: İngilizce, Fransızca, Svahili, Lingala, Amharca, Arapça, Afrikaanca, İspanyolca, Portekizce, Almanca, İtalyanca, Felemenkçe, Lehçe, Rumence, Türkçe ve Farsça. İspanyolca ve Portekizcenin ikişer versiyonu var ve daha fazla Afrika dili yolda."
+    ]
+  ],
+  "pages_title": "Herkesin ziyaret edebileceği sayfalar",
+  "pages_body": "Kuruluşlar, okullar ve projeler kendi sayfalarını yönetir. Bir sayfa herkese açıktır: hesabın olmasa bile açıp gezebilirsin.",
+  "net_cap1": "Elikianet'in resmi sayfası.",
+  "net_cap2": "Eğitici oyunumuzun evi olan Name It! sayfası.",
+  "visit_elikianet": "Elikianet sayfasını ziyaret et",
+  "visit_nameit": "Name It! sayfasını ziyaret et",
+  "learn_eyebrow": "Öğrenme",
+  "learn_title": "Öğrenciler için de tasarlandı.",
+  "nameit_tag": "Gör. Bil. Adlandır.",
+  "nameit_body": "Name It!, eczacılık, tıp ve sağlık bilimleri öğrencileri için eğitici oyunumuzdur. Bir yapı parlar, sen de adını söylersin. 2B ve 3B iskelet kemikleriyle başla, sonra arkadaşlarınla dostane yarışmalarda karşı karşıya gel.",
+  "nameit_points": [
+    "Adım adım öğren: tanı, kopyala, ipucu, hatırla, sınav",
+    "Yazarak, seçerek veya konuşarak cevap ver",
+    "Arkadaşlarınla ve sınıf arkadaşlarınla canlı sıralamalı ücretsiz yarışlar"
+  ],
+  "nameit_caption": "Elikianet içinde kaydedilmiş Name It! oyunundan bir an.",
+  "video_note": "Video · 30 saniye · 1 MB",
+  "tap_sound": "Ses için dokun",
+  "learn_items": [
+    [
+      "Kendi dilinde prospektüsler",
+      "İlaç bilgi formlarını en iyi anladığın dilde okuyabilirsin."
+    ]
+  ],
+  "eco_eyebrow": "Girişimlerimiz",
+  "eco_status": "Geliştiriliyor",
+  "eco_sub": "Sorumlu ilaç yönetimi",
+  "eco_body": "Son kullanma tarihi geçmiş ve kullanılmayan ilaçlar, her yerde çevre ve halk sağlığı için sessiz bir sorundur. EcoPharm, eczaneler, profesyoneller ve öğrenme için geliştirdiğimiz araçları önlenebilir ilaç israfını önlemeye yardımcı olmak ve kullanılamaz ilaçların güvenli ve yetkili bir şekilde imha edilmesini sağlamak için kullanan bir Elikianet girişimidir.",
+  "eco_items": [
+    [
+      "İsrafı önlemek",
+      "Eczanelerin ve sağlık tesislerinin stoklarını son kullanma tarihinden önce kullanmalarına yardımcı olan tarih takibi ve uyarılar."
+    ],
+    [
+      "İmhayı izlemek",
+      "Kullanılamaz ilaçları bildirmek ve yetkili imhaya kadar takip etmek için basit bir dijital kayıt."
+    ],
+    [
+      "Eğitmek",
+      "Eczane çalışanları ve öğrenciler için eğitim, halk için de ilaçların güvenli şekilde atılması hakkında açık rehberlik."
+    ],
+    [
+      "Bağlamak",
+      "Eczaneleri, sağlık kurumlarını ve yetkili ortakları tek ve şeffaf bir süreç etrafında bir araya getirmek."
+    ]
+  ],
+  "eco_note": "EcoPharm, farklı sağlık sistemlerinde çalışabilmesi için yerel düzenlemelere uyum sağlayacak şekilde tasarlandı.",
+  "who_eyebrow": "Kimler için",
+  "who_title": "Tüm sağlık alanı için tek bir ağ.",
+  "who_everyone": "Herkes",
+  "who_everyone_body": "İlaç arayan herkes, eczanelerde arama yapmak ve güvendiği sağlık seslerini takip etmek için standart bir hesap oluşturabilir.",
+  "who_pro": "Sağlık profesyonelleri",
+  "who_stu": "Öğrenciler",
+  "who_inst": "Kurumlar",
+  "where_eyebrow": "Neredeyiz",
+  "where_title": "Bugün iki ülkede kullanılabilir.",
+  "where_rows": [
+    [
+      "Kongo DC",
+      "Platformun tamamı"
+    ],
+    [
+      "Amerika Birleşik Devletleri",
+      "Profesyonel ağ ve Name It!"
+    ]
+  ],
+  "team_eyebrow": "Ekip",
+  "team_title": "Elikianet'in arkasındaki insanlar.",
+  "team": [
+    [
+      "Kurucu",
+      "Eczacı ve University of Texas at Dallas'ta Biyomedikal Mühendisliği doktora öğrencisi; yeni ortaya çıkan RNA virüslerini incelemek ve sepsis teşhisini geliştirmek için mikroakışkan teknolojiler kullanıyor."
+    ],
+    [
+      "Yerel uygulama yöneticisi, Kinşasa",
+      "Kinşasa Üniversitesi'nde yetişmiş fizikçi. Elikianet'in Kongo DC'de eczaneler, sağlık profesyonelleri ve kurumlarla yaygınlaşmasına öncülük ediyor."
+    ]
+  ],
+  "credentials": "Kayıtlı eczacı · CNOP no. 2418/18",
+  "on_linkedin": "LinkedIn'de",
+  "on_elikianet": "Elikianet'te",
+  "contact_eyebrow": "İletişim",
+  "contact_title": "Bizimle konuş.",
+  "contacts": [
+    "Genel destek",
+    "Grady Mukubwa, kurucu",
+    "Eunice Ngomba, Kinşasa"
+  ],
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "qr_title": "Elikianet'i açmak için tara",
+  "qr_body": "Telefonunun kamerasını koda doğrult.",
+  "footer_tag": "İlaç elinizin altında.",
+  "privacy": "Gizlilik",
+  "terms": "Koşullar",
+  "rights": "Tüm hakları saklıdır.",
+  "PROFESSIONALS": [
+    "Eczacılar",
+    "Hekimler",
+    "Hemşireler",
+    "Diş hekimleri",
+    "Ebeler",
+    "Fizyoterapistler",
+    "Tıbbi laboratuvar uzmanları",
+    "Ruh sağlığı uzmanları",
+    "Halk sağlığı uzmanları",
+    "Diyetisyenler",
+    "Optometristler",
+    "Tıbbi görüntüleme uzmanları",
+    "Ergoterapistler",
+    "Acil sağlık profesyonelleri"
+  ],
+  "STUDENTS": [
+    "Eczacılık öğrencileri",
+    "Tıp öğrencileri",
+    "Hemşirelik öğrencileri",
+    "Diş hekimliği öğrencileri",
+    "Ebelik öğrencileri",
+    "Fizyoterapi öğrencileri",
+    "Tıbbi laboratuvar öğrencileri",
+    "Beslenme ve diyetetik öğrencileri",
+    "Halk sağlığı öğrencileri",
+    "Tıp öncesi hazırlık öğrencileri"
+  ],
+  "INSTITUTIONS": [
+    "Eczaneler",
+    "Ecza depoları",
+    "Hastaneler",
+    "Klinikler ve sağlık merkezleri",
+    "Tıbbi laboratuvarlar",
+    "Tanı ve görüntüleme merkezleri",
+    "Muayenehaneler",
+    "Diş klinikleri",
+    "Rehabilitasyon merkezleri",
+    "Ruh sağlığı merkezleri",
+    "Doğumevleri",
+    "Diyaliz merkezleri",
+    "Kan bankaları",
+    "Halk sağlığı kuruluşları ve sağlık STK'ları"
+  ]
+}

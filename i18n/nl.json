@@ -1,0 +1,220 @@
+{
+  "title": "Elikianet | Toegang tot geneesmiddelen en het professionele netwerk van de zorg",
+  "description": "Elikianet helpt mensen de geneesmiddelen die ze nodig hebben te vinden bij apotheken in de buurt, en brengt zorgprofessionals, studenten en instellingen samen in één professioneel netwerk. Beschikbaar in DR Congo en de Verenigde Staten.",
+  "nav": [
+    "Missie",
+    "Apotheken",
+    "Netwerk",
+    "Name It!",
+    "EcoPharm",
+    "Voor wie",
+    "Team",
+    "Contact"
+  ],
+  "open_app": "Open Elikianet",
+  "skip": "Naar de inhoud",
+  "hero_eyebrow": "Toegang tot geneesmiddelen",
+  "hero_title": "Geneesmiddelen binnen handbereik.",
+  "hero_lead": "Elikianet helpt je de geneesmiddelen die je nodig hebt te vinden bij apotheken in de buurt, en brengt zorgprofessionals, studenten en instellingen samen in één professioneel netwerk.",
+  "hero_cta": "Word lid van Elikianet",
+  "hero_cta2": "Wat we doen",
+  "hero_caption": "Het inlogscherm van Elikianet, zoals het er vandaag uitziet.",
+  "mission_eyebrow": "Onze missie",
+  "mission_title": "Betere zorg begint met betere verbindingen.",
+  "mission_body": "Geneesmiddelen vinden, een apotheek laten groeien, contact maken met collega's of een loopbaan in de zorg opbouwen zou niet ingewikkeld moeten zijn. Elikianet brengt patiënten, apotheken, zorgprofessionals, instellingen en studenten samen in één verbonden zorggemeenschap.",
+  "name_title": "Waarom „Elikianet”",
+  "name_body": "Elikia betekent hoop in het Lingala. Elikianet wil deuren openen, kansen creëren en geneesmiddelen en zorg toegankelijker maken voor iedereen, overal.",
+  "tagline": "Jouw gezondheid. Jouw vak. Jouw gemeenschap. Eén netwerk.",
+  "mission_note": "Elikianet is geen kliniek. We bieden geen consulten, diagnoses of behandelingen. Ons werk is toegang tot geneesmiddelen en de professionele gemeenschap eromheen.",
+  "ph_eyebrow": "Voor apotheken en de mensen die ze helpen",
+  "ph_title": "Vind het geneesmiddel. Vind de apotheek die het heeft.",
+  "ph_items": [
+    [
+      "Zoek in meerdere apotheken",
+      "Zoek naar één of meer geneesmiddelen en zie welke geverifieerde apotheken ze op voorraad hebben."
+    ],
+    [
+      "Reserveer om af te halen",
+      "Stuur de apotheek een afhaalverzoek en haal je geneesmiddel op zodra het klaarstaat."
+    ],
+    [
+      "Een werkplek voor de apotheek",
+      "Apotheken beheren voorraad, verkopen, online bestellingen en berichten vanuit PharmacySpace, met een eenvoudige kassa."
+    ],
+    [
+      "Werk als team",
+      "Apotheekhouders kunnen hun personeel uitnodigen en kiezen welke onderdelen iedereen mag gebruiken."
+    ]
+  ],
+  "ph_caption": "De PharmacySpace-kassa op een telefoon, terwijl een verkoop wordt geregistreerd. Demo-apotheek en demo-cijfers.",
+  "dir_title": "Waar we naartoe gaan",
+  "dir_body": "We bouwen de verbindingen waar geneesmiddelen van afhangen: apotheken met patiënten, apotheken onderling, apotheken met ziekenhuizen en ziekenhuizen onderling. Als een geneesmiddel op de ene plek op is, moet het systeem weten waar het nog te vinden is.",
+  "dir_links": [
+    "Apotheek ↔ Patiënt",
+    "Apotheek ↔ Apotheek",
+    "Apotheek ↔ Farmaceutisch depot",
+    "Apotheek ↔ Ziekenhuis",
+    "Ziekenhuis ↔ Ziekenhuis"
+  ],
+  "net_eyebrow": "Professioneel netwerk",
+  "net_title": "Een professioneel netwerk voor iedereen die in de zorg werkt.",
+  "net_lead": "Op Elikianet ontmoeten zorgprofessionals, studenten en instellingen elkaar, delen ze hun werk en leren ze van elkaar, ieder in de eigen taal.",
+  "net_items": [
+    [
+      "Profielen en verificatie",
+      "Professionals en instellingen laten zien wie ze zijn. Geverifieerde accounts hebben een badge, zodat je weet met wie je praat."
+    ],
+    [
+      "Feed, clips en pagina's",
+      "Deel berichten, foto's en korte video's. Ziekenhuizen, scholen en organisaties kunnen hun eigen pagina beheren."
+    ],
+    [
+      "Berichten",
+      "Praat rechtstreeks met collega's, apotheken en instellingen."
+    ],
+    [
+      "Jouw taal",
+      "Elikianet werkt in 16 talen: Engels, Frans, Swahili, Lingala, Amhaars, Arabisch, Afrikaans, Spaans, Portugees, Duits, Italiaans, Nederlands, Pools, Roemeens, Turks en Perzisch. Spaans en Portugees hebben elk twee versies, en er komen meer Afrikaanse talen aan."
+    ]
+  ],
+  "pages_title": "Pagina's die iedereen kan bezoeken",
+  "pages_body": "Organisaties, scholen en projecten beheren hun eigen pagina. Een pagina is openbaar: je kunt hem openen en bekijken, ook zonder account.",
+  "net_cap1": "De officiële pagina van Elikianet.",
+  "net_cap2": "De pagina van Name It!, het thuis van ons leerspel.",
+  "visit_elikianet": "Bezoek de pagina van Elikianet",
+  "visit_nameit": "Bezoek de pagina van Name It!",
+  "learn_eyebrow": "Leren",
+  "learn_title": "Ook gemaakt voor studenten.",
+  "nameit_tag": "Zie het. Weet het. Benoem het.",
+  "nameit_body": "Name It! is ons leerspel voor studenten farmacie, geneeskunde en gezondheidswetenschappen. Een structuur licht op en jij noemt de naam. Begin met de botten van het skelet in 2D en 3D en neem het daarna op tegen je medestudenten in vriendschappelijke wedstrijden.",
+  "nameit_points": [
+    "Leer stap voor stap: kennismaken, overschrijven, hint, onthouden, toets",
+    "Antwoord door te typen, te kiezen of te spreken",
+    "Gratis races met vrienden en medestudenten, met live ranglijst"
+  ],
+  "nameit_caption": "Name It! in actie, opgenomen in Elikianet.",
+  "video_note": "Video · 30 seconden · 1 MB",
+  "tap_sound": "Tik voor geluid",
+  "learn_items": [
+    [
+      "Bijsluiters in jouw taal",
+      "Informatiebladen over geneesmiddelen kun je lezen in de taal die je het best begrijpt."
+    ]
+  ],
+  "eco_eyebrow": "Onze initiatieven",
+  "eco_status": "In ontwikkeling",
+  "eco_sub": "Verantwoord omgaan met geneesmiddelen",
+  "eco_body": "Verlopen en ongebruikte geneesmiddelen zijn overal een stil probleem voor het milieu en de volksgezondheid. EcoPharm is een initiatief van Elikianet dat onze hulpmiddelen voor apotheken, professionals en leren inzet om vermijdbare verspilling van geneesmiddelen te helpen voorkomen en ervoor te zorgen dat onbruikbare geneesmiddelen veilig en erkend worden afgevoerd.",
+  "eco_items": [
+    [
+      "Verspilling voorkomen",
+      "Bewaking van vervaldatums en meldingen die apotheken en zorginstellingen helpen hun voorraad te gebruiken voordat die verloopt."
+    ],
+    [
+      "Afvoer volgen",
+      "Een eenvoudig digitaal register om onbruikbare geneesmiddelen te melden en te volgen tot hun erkende vernietiging."
+    ],
+    [
+      "Voorlichten",
+      "Training voor apotheekpersoneel en studenten, en duidelijke uitleg voor het publiek over het veilig weggooien van geneesmiddelen."
+    ],
+    [
+      "Verbinden",
+      "Apotheken, zorginstellingen en erkende partners samenbrengen rond één transparant proces."
+    ]
+  ],
+  "eco_note": "EcoPharm is ontworpen om zich aan te passen aan lokale regels, zodat het in verschillende zorgstelsels kan werken.",
+  "who_eyebrow": "Voor wie",
+  "who_title": "Eén netwerk voor de hele zorg.",
+  "who_everyone": "Iedereen",
+  "who_everyone_body": "Iedereen die een geneesmiddel zoekt, kan een standaardaccount aanmaken om in apotheken te zoeken en de zorgstemmen te volgen die hij of zij vertrouwt.",
+  "who_pro": "Zorgprofessionals",
+  "who_stu": "Studenten",
+  "who_inst": "Instellingen",
+  "where_eyebrow": "Waar we zijn",
+  "where_title": "Vandaag beschikbaar in twee landen.",
+  "where_rows": [
+    [
+      "DR Congo",
+      "Volledig platform"
+    ],
+    [
+      "Verenigde Staten",
+      "Professioneel netwerk en Name It!"
+    ]
+  ],
+  "team_eyebrow": "Team",
+  "team_title": "De mensen achter Elikianet.",
+  "team": [
+    [
+      "Oprichter",
+      "Apotheker en promovendus Biomedische Technologie aan de University of Texas at Dallas, waar hij microfluïdische technologieën gebruikt om opkomende RNA-virussen te bestuderen en de diagnose van sepsis te verbeteren."
+    ],
+    [
+      "Manager lokale uitrol, Kinshasa",
+      "Natuurkundige, opgeleid aan de Universiteit van Kinshasa. Leidt de uitrol van Elikianet in DR Congo met apotheken, zorgprofessionals en instellingen."
+    ]
+  ],
+  "credentials": "Geregistreerd apotheker · CNOP nr. 2418/18",
+  "on_linkedin": "op LinkedIn",
+  "on_elikianet": "op Elikianet",
+  "contact_eyebrow": "Contact",
+  "contact_title": "Praat met ons.",
+  "contacts": [
+    "Algemene ondersteuning",
+    "Grady Mukubwa, oprichter",
+    "Eunice Ngomba, Kinshasa"
+  ],
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "qr_title": "Scan om Elikianet te openen",
+  "qr_body": "Richt de camera van je telefoon op de code.",
+  "footer_tag": "Geneesmiddelen binnen handbereik.",
+  "privacy": "Privacy",
+  "terms": "Voorwaarden",
+  "rights": "Alle rechten voorbehouden.",
+  "PROFESSIONALS": [
+    "Apothekers",
+    "Artsen",
+    "Verpleegkundigen",
+    "Tandartsen",
+    "Verloskundigen",
+    "Fysiotherapeuten",
+    "Medisch laboranten",
+    "Professionals in de geestelijke gezondheidszorg",
+    "Professionals in de publieke gezondheid",
+    "Diëtisten",
+    "Optometristen",
+    "Medisch beeldvormingsdeskundigen",
+    "Ergotherapeuten",
+    "Spoedzorgprofessionals"
+  ],
+  "STUDENTS": [
+    "Studenten farmacie",
+    "Studenten geneeskunde",
+    "Studenten verpleegkunde",
+    "Studenten tandheelkunde",
+    "Studenten verloskunde",
+    "Studenten fysiotherapie",
+    "Studenten biomedische laboratoriumtechniek",
+    "Studenten voeding en diëtetiek",
+    "Studenten gezondheidswetenschappen",
+    "Studenten vooropleiding geneeskunde"
+  ],
+  "INSTITUTIONS": [
+    "Apotheken",
+    "Farmaceutische groothandels",
+    "Ziekenhuizen",
+    "Klinieken en gezondheidscentra",
+    "Medische laboratoria",
+    "Diagnostische en beeldvormingscentra",
+    "Huisartsen- en specialistenpraktijken",
+    "Tandartspraktijken",
+    "Revalidatiecentra",
+    "Centra voor geestelijke gezondheid",
+    "Kraamklinieken",
+    "Dialysecentra",
+    "Bloedbanken",
+    "Organisaties voor publieke gezondheid en gezondheids-ngo's"
+  ]
+}

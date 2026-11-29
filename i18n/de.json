@@ -1,0 +1,220 @@
+{
+  "title": "Elikianet | Zugang zu Medikamenten und das berufliche Netzwerk der Gesundheit",
+  "description": "Elikianet hilft Menschen, die Medikamente, die sie brauchen, in Apotheken in ihrer Nähe zu finden, und bringt Gesundheitsfachkräfte, Studierende und Einrichtungen in einem beruflichen Netzwerk zusammen. Verfügbar in der DR Kongo und den Vereinigten Staaten.",
+  "nav": [
+    "Mission",
+    "Apotheken",
+    "Netzwerk",
+    "Name It!",
+    "EcoPharm",
+    "Für wen",
+    "Team",
+    "Kontakt"
+  ],
+  "open_app": "Elikianet öffnen",
+  "skip": "Zum Inhalt springen",
+  "hero_eyebrow": "Zugang zu Medikamenten",
+  "hero_title": "Medikamente in Reichweite.",
+  "hero_lead": "Elikianet hilft dir, die Medikamente, die du brauchst, in Apotheken in deiner Nähe zu finden, und bringt Gesundheitsfachkräfte, Studierende und Einrichtungen in einem beruflichen Netzwerk zusammen.",
+  "hero_cta": "Bei Elikianet mitmachen",
+  "hero_cta2": "Was wir tun",
+  "hero_caption": "Der Anmeldebildschirm von Elikianet, so wie er heute aussieht.",
+  "mission_eyebrow": "Unsere Mission",
+  "mission_title": "Bessere Gesundheit beginnt mit besseren Verbindungen.",
+  "mission_body": "Medikamente finden, eine Apotheke wachsen lassen, sich mit Kolleginnen und Kollegen vernetzen oder eine Karriere im Gesundheitswesen aufbauen sollte nicht kompliziert sein. Elikianet bringt Patientinnen und Patienten, Apotheken, Gesundheitsfachkräfte, Einrichtungen und Studierende in einer vernetzten Gesundheitsgemeinschaft zusammen.",
+  "name_title": "Warum „Elikianet“",
+  "name_body": "Elikia bedeutet Hoffnung auf Lingala. Elikianet will Türen öffnen, Chancen schaffen und Medikamente und Gesundheitsversorgung für alle und überall zugänglicher machen.",
+  "tagline": "Deine Gesundheit. Dein Beruf. Deine Gemeinschaft. Ein Netzwerk.",
+  "mission_note": "Elikianet ist keine Klinik. Wir bieten keine Beratung, Diagnose oder Behandlung an. Unsere Arbeit ist der Zugang zu Medikamenten und die berufliche Gemeinschaft rund um ihn.",
+  "ph_eyebrow": "Für Apotheken und die Menschen, die sie versorgen",
+  "ph_title": "Finde das Medikament. Finde die Apotheke, die es hat.",
+  "ph_items": [
+    [
+      "In mehreren Apotheken suchen",
+      "Suche nach einem oder mehreren Medikamenten und sieh, welche verifizierten Apotheken sie vorrätig haben."
+    ],
+    [
+      "Zur Abholung reservieren",
+      "Sende der Apotheke eine Abholanfrage und hole dein Medikament ab, sobald es bereit ist."
+    ],
+    [
+      "Ein Arbeitsbereich für die Apotheke",
+      "Apotheken verwalten Bestand, Verkäufe, Online-Bestellungen und Nachrichten in PharmacySpace, über eine einfache Kasse."
+    ],
+    [
+      "Im Team arbeiten",
+      "Apothekeninhaber können ihr Personal einladen und festlegen, welche Bereiche jede Person nutzen darf."
+    ]
+  ],
+  "ph_caption": "Die PharmacySpace-Kasse auf einem Handy beim Erfassen eines Verkaufs. Demo-Apotheke und Demo-Zahlen.",
+  "dir_title": "Wohin wir gehen",
+  "dir_body": "Wir bauen die Verbindungen, von denen Medikamente abhängen: Apotheken mit Patienten, Apotheken untereinander, Apotheken mit Krankenhäusern und Krankenhäuser untereinander. Wenn ein Medikament an einem Ort ausgeht, sollte das System wissen, wo es sonst zu finden ist.",
+  "dir_links": [
+    "Apotheke ↔ Patient",
+    "Apotheke ↔ Apotheke",
+    "Apotheke ↔ Pharmazeutisches Depot",
+    "Apotheke ↔ Krankenhaus",
+    "Krankenhaus ↔ Krankenhaus"
+  ],
+  "net_eyebrow": "Berufliches Netzwerk",
+  "net_title": "Ein berufliches Netzwerk für alle, die im Gesundheitswesen arbeiten.",
+  "net_lead": "Auf Elikianet treffen sich Gesundheitsfachkräfte, Studierende und Einrichtungen, teilen ihre Arbeit und lernen voneinander, jede und jeder in der eigenen Sprache.",
+  "net_items": [
+    [
+      "Profile und Verifizierung",
+      "Fachkräfte und Einrichtungen zeigen, wer sie sind. Verifizierte Konten tragen ein Abzeichen, damit man weiß, mit wem man spricht."
+    ],
+    [
+      "Feed, Clips und Seiten",
+      "Teile Beiträge, Fotos und kurze Videos. Krankenhäuser, Schulen und Organisationen können eigene Seiten betreiben."
+    ],
+    [
+      "Nachrichten",
+      "Sprich direkt mit Kolleginnen und Kollegen, Apotheken und Einrichtungen."
+    ],
+    [
+      "Deine Sprache",
+      "Elikianet funktioniert in 16 Sprachen: Englisch, Französisch, Swahili, Lingala, Amharisch, Arabisch, Afrikaans, Spanisch, Portugiesisch, Deutsch, Italienisch, Niederländisch, Polnisch, Rumänisch, Türkisch und Persisch. Spanisch und Portugiesisch gibt es jeweils in zwei Varianten, und weitere afrikanische Sprachen sind unterwegs."
+    ]
+  ],
+  "pages_title": "Seiten, die jeder besuchen kann",
+  "pages_body": "Organisationen, Schulen und Projekte betreiben eigene Seiten. Eine Seite ist öffentlich: Du kannst sie auch ohne Konto öffnen und durchstöbern.",
+  "net_cap1": "Die offizielle Elikianet-Seite.",
+  "net_cap2": "Die Seite von Name It!, das Zuhause unseres Lernspiels.",
+  "visit_elikianet": "Elikianet-Seite besuchen",
+  "visit_nameit": "Name It!-Seite besuchen",
+  "learn_eyebrow": "Lernen",
+  "learn_title": "Auch für Studierende gemacht.",
+  "nameit_tag": "Sehen. Wissen. Benennen.",
+  "nameit_body": "Name It! ist unser Lernspiel für Studierende der Pharmazie, Medizin und Gesundheitswissenschaften. Eine Struktur leuchtet auf, und du nennst ihren Namen. Beginne mit den Knochen des Skeletts in 2D und 3D und tritt dann in freundschaftlichen Wettbewerben gegen deine Kommilitonen an.",
+  "nameit_points": [
+    "Schritt für Schritt lernen: kennenlernen, abschreiben, Hinweis, erinnern, Test",
+    "Antworte per Tippen, Auswählen oder Sprechen",
+    "Kostenlose Rennen mit Freunden und Kommilitonen, mit Live-Rangliste"
+  ],
+  "nameit_caption": "Name It! im Einsatz, aufgenommen in Elikianet.",
+  "video_note": "Video · 30 Sekunden · 1 MB",
+  "tap_sound": "Tippen für Ton",
+  "learn_items": [
+    [
+      "Beipackzettel in deiner Sprache",
+      "Informationsblätter zu Medikamenten können in der Sprache gelesen werden, die du am besten verstehst."
+    ]
+  ],
+  "eco_eyebrow": "Unsere Initiativen",
+  "eco_status": "In Entwicklung",
+  "eco_sub": "Verantwortungsvoller Umgang mit Medikamenten",
+  "eco_body": "Abgelaufene und ungenutzte Medikamente sind überall ein stilles Problem für Umwelt und öffentliche Gesundheit. EcoPharm ist eine Initiative von Elikianet, die unsere Werkzeuge für Apotheken, Fachkräfte und das Lernen nutzt, um vermeidbare Medikamentenverschwendung zu verhindern und sicherzustellen, dass unbrauchbare Medikamente sicher und zugelassen entsorgt werden.",
+  "eco_items": [
+    [
+      "Verschwendung vermeiden",
+      "Verfallsdaten-Überwachung und Hinweise, die Apotheken und Gesundheitseinrichtungen helfen, ihren Bestand vor dem Ablauf zu nutzen."
+    ],
+    [
+      "Entsorgung nachverfolgen",
+      "Ein einfaches digitales Register, um unbrauchbare Medikamente zu melden und bis zu ihrer zugelassenen Vernichtung zu verfolgen."
+    ],
+    [
+      "Aufklären",
+      "Schulungen für Apothekenpersonal und Studierende sowie klare Hinweise für die Öffentlichkeit zur sicheren Entsorgung von Medikamenten."
+    ],
+    [
+      "Verbinden",
+      "Apotheken, Gesundheitseinrichtungen und zugelassene Partner um einen einzigen, transparenten Ablauf zusammenbringen."
+    ]
+  ],
+  "eco_note": "EcoPharm ist so gestaltet, dass es sich an lokale Vorschriften anpasst und in unterschiedlichen Gesundheitssystemen funktionieren kann.",
+  "who_eyebrow": "Für wen",
+  "who_title": "Ein Netzwerk für das ganze Gesundheitswesen.",
+  "who_everyone": "Alle",
+  "who_everyone_body": "Wer ein Medikament sucht, kann ein Standardkonto erstellen, um in Apotheken zu suchen und den Stimmen aus dem Gesundheitswesen zu folgen, denen er oder sie vertraut.",
+  "who_pro": "Gesundheitsfachkräfte",
+  "who_stu": "Studierende",
+  "who_inst": "Einrichtungen",
+  "where_eyebrow": "Wo wir sind",
+  "where_title": "Heute in zwei Ländern verfügbar.",
+  "where_rows": [
+    [
+      "DR Kongo",
+      "Gesamte Plattform"
+    ],
+    [
+      "Vereinigte Staaten",
+      "Berufliches Netzwerk und Name It!"
+    ]
+  ],
+  "team_eyebrow": "Team",
+  "team_title": "Die Menschen hinter Elikianet.",
+  "team": [
+    [
+      "Gründer",
+      "Apotheker und Doktorand in Biomedizintechnik an der University of Texas at Dallas, wo er mit Mikrofluidik-Technologien neu auftretende RNA-Viren erforscht und die Sepsis-Diagnostik verbessert."
+    ],
+    [
+      "Leiterin der lokalen Umsetzung, Kinshasa",
+      "Physikerin, ausgebildet an der Universität Kinshasa. Leitet die Einführung von Elikianet in der DR Kongo mit Apotheken, Gesundheitsfachkräften und Einrichtungen."
+    ]
+  ],
+  "credentials": "Approbierter Apotheker · CNOP Nr. 2418/18",
+  "on_linkedin": "auf LinkedIn",
+  "on_elikianet": "auf Elikianet",
+  "contact_eyebrow": "Kontakt",
+  "contact_title": "Sprich mit uns.",
+  "contacts": [
+    "Allgemeiner Support",
+    "Grady Mukubwa, Gründer",
+    "Eunice Ngomba, Kinshasa"
+  ],
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "qr_title": "Scannen, um Elikianet zu öffnen",
+  "qr_body": "Richte die Kamera deines Handys auf den Code.",
+  "footer_tag": "Medikamente in Reichweite.",
+  "privacy": "Datenschutz",
+  "terms": "Nutzungsbedingungen",
+  "rights": "Alle Rechte vorbehalten.",
+  "PROFESSIONALS": [
+    "Apotheker",
+    "Ärzte",
+    "Pflegekräfte",
+    "Zahnärzte",
+    "Hebammen",
+    "Physiotherapeuten",
+    "Fachkräfte der Labormedizin",
+    "Fachkräfte für psychische Gesundheit",
+    "Fachkräfte für öffentliche Gesundheit",
+    "Ernährungsberater und Diätassistenten",
+    "Optometristen",
+    "Fachkräfte der medizinischen Bildgebung",
+    "Ergotherapeuten",
+    "Notfallfachkräfte"
+  ],
+  "STUDENTS": [
+    "Pharmaziestudierende",
+    "Medizinstudierende",
+    "Pflegeauszubildende und -studierende",
+    "Zahnmedizinstudierende",
+    "Hebammenstudierende",
+    "Physiotherapiestudierende",
+    "Studierende der Labormedizin",
+    "Studierende der Ernährungswissenschaft",
+    "Studierende der Gesundheitswissenschaften",
+    "Studierende der medizinischen Vorbereitung"
+  ],
+  "INSTITUTIONS": [
+    "Apotheken",
+    "Pharmagroßhändler",
+    "Krankenhäuser",
+    "Kliniken und Gesundheitszentren",
+    "Medizinische Labore",
+    "Diagnose- und Bildgebungszentren",
+    "Arztpraxen",
+    "Zahnarztpraxen",
+    "Rehabilitationszentren",
+    "Zentren für psychische Gesundheit",
+    "Geburtskliniken",
+    "Dialysezentren",
+    "Blutbanken",
+    "Organisationen für öffentliche Gesundheit und Gesundheits-NGOs"
+  ]
+}
