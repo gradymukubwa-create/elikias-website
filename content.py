@@ -140,7 +140,7 @@ T = {
         ("Grady Mukubwa", "Founder", "Pharmacist trained at the University of Kinshasa, where he is a junior lecturer in the Faculty of Pharmaceutical Sciences. A PhD student in Biomedical Engineering at the University of Texas at Dallas, he uses microfluidic technologies to study emerging RNA viruses and to improve the diagnosis of sepsis."),
         ("Eunice Ngomba", "Local Implementation Manager, Kinshasa", "Physicist trained at the University of Kinshasa. She leads the rollout of Elikianet in DR Congo, working with pharmacies, healthcare professionals and institutions."),
     ],
-    "credentials": {"Grady Mukubwa": "Licensed pharmacist · Registered with the CNOP, no. 2418/18"},
+    "credentials": {"Grady Mukubwa": "Licensed pharmacist · Registered with the CNOP, no.\u00a02418/18"},
 
     "on_linkedin": "on LinkedIn", "on_elikianet": "on Elikianet",
     "contact_eyebrow": "Contact",
@@ -246,7 +246,7 @@ T = {
     "who_eyebrow": "Pour qui ?",
     "who_title": "Un seul réseau pour tous les acteurs de la santé.",
     "who_everyone": "Tout le monde",
-    "who_everyone_body": "Toute personne à la recherche d’un médicament peut créer un compte standard pour interroger les pharmacies et suivre les professionnels et les établissements de santé en qui elle a confiance.",
+    "who_everyone_body": "Toute personne à la recherche d’un médicament peut créer un compte standard pour effectuer des recherches auprès des pharmacies et suivre les professionnels et établissements de santé en qui elle a confiance.",
     "who_pro": "Professionnels de santé",
     "who_stu": "Étudiants",
     "who_inst": "Établissements",
@@ -263,7 +263,7 @@ T = {
         ("Grady Mukubwa", "Fondateur", "Pharmacien formé à l’Université de Kinshasa, où il est assistant à la Faculté des sciences pharmaceutiques. Doctorant en génie biomédical à l’Université du Texas à Dallas, il recourt aux technologies microfluidiques pour étudier les virus à ARN émergents et améliorer le diagnostic du sepsis."),
         ("Eunice Ngomba", "Responsable de la mise en œuvre locale, Kinshasa", "Physicienne formée à l’Université de Kinshasa, elle dirige le déploiement d’Elikianet en RD Congo auprès des pharmacies, des professionnels de santé et des établissements."),
     ],
-    "credentials": {"Grady Mukubwa": "Pharmacien agréé · Inscrit au CNOP sous le n° 2418/18"},
+    "credentials": {"Grady Mukubwa": "Pharmacien agréé · Inscrit au CNOP sous le n°\u00a02418/18"},
 
     "on_linkedin": "sur LinkedIn", "on_elikianet": "sur Elikianet",
     "contact_eyebrow": "Contact",
