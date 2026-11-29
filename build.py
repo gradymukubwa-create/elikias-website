@@ -29,7 +29,7 @@ LANGS = [l for l in ALL_LANGS if l[0] in SITE_LANGS]
 # Extra fonts for scripts Sora/Inter do not cover.
 SCRIPT_FONT = {"ar": "Noto+Sans+Arabic:wght@400;500;600", "fa": "Vazirmatn:wght@400;500;600", "am": "Noto+Sans+Ethiopic:wght@400;500;600"}
 SCRIPT_FAMILY = {"ar": '"Noto Sans Arabic"', "fa": '"Vazirmatn"', "am": '"Noto Sans Ethiopic"'}
-DIR_LINKS = {"en": ["Pharmacy ↔ Patient", "Pharmacy ↔ Pharmacy", "Pharmacy ↔ Drugstore", "Pharmacy ↔ Hospital", "Hospital ↔ Hospital"],
+DIR_LINKS = {"en": ["Pharmacy ↔ Patient", "Pharmacy ↔ Pharmacy", "Pharmacy ↔ Pharmaceutical depot", "Pharmacy ↔ Hospital", "Hospital ↔ Hospital"],
              "fr": ["Pharmacie ↔ Patient", "Pharmacie ↔ Pharmacie", "Pharmacie ↔ Dépôt pharmaceutique", "Pharmacie ↔ Hôpital", "Hôpital ↔ Hôpital"]}
 LISTS = {"PROFESSIONALS": PROFESSIONALS, "STUDENTS": STUDENTS, "INSTITUTIONS": INSTITUTIONS}
 
@@ -451,7 +451,7 @@ def body(lang, a, hrefs):
     items = lambda xs: "".join(f"<li><h3>{e(h)}</h3><p>{e(p)}</p></li>" for h, p in xs)
     links = DIR_LINKS[lang]
     globe = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>')
-    picker = (f'<details class="langs"><summary aria-label="Language">{globe}<span class="ln-long">{e(LANG_INFO[lang]["name"])}</span><span class="ln-short" aria-hidden="true">{e(lang.split("-")[0].upper())}</span></summary><ul>'
+    picker = (f'<details class="langs"><summary aria-label="{e(t["aria_language"])}">{globe}<span class="ln-long">{e(LANG_INFO[lang]["name"])}</span><span class="ln-short" aria-hidden="true">{e(lang.split("-")[0].upper())}</span></summary><ul>'
               + "".join(f'<li><a href="{hrefs[c]}" hreflang="{c}" lang="{c}" dir="{LANG_INFO[c]["dir"]}"'
                         + (' aria-current="true"' if c == lang else "") + f'>{e(n)}</a></li>' for c, n, *_ in LANGS)
               + '</ul></details>')
@@ -479,14 +479,14 @@ def body(lang, a, hrefs):
     return f"""<a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="Elikianet"><img src="{a}logo-160.webp" alt="" width="34" height="34">Elikianet</a>
-  <nav aria-label="Main"><ul class="menu">{nav}</ul></nav>
+  <nav aria-label="{e(t['aria_main_nav'])}"><ul class="menu">{nav}</ul></nav>
   <div class="top-actions">{picker}
   <a class="btn btn-solid" href="{APP_URL}">{e(t['open_app'])}</a></div>
 </div></header>
 
 <main id="main">
 <section class="hero" id="top"><div class="wrap">
-  <img class="hero-mark" src="{a}logo-160.webp" alt="Elikianet logo" width="84" height="84">
+  <img class="hero-mark" src="{a}logo-160.webp" alt="{e(t['logo_alt'])}" width="84" height="84">
   <p class="eyebrow">{e(t['hero_eyebrow'])}</p>
   <h1 style="margin-top:18px">{e(t['hero_title'])}</h1>
   <p class="lead">{e(t['hero_lead'])}</p>
@@ -524,7 +524,7 @@ def body(lang, a, hrefs):
   <div class="head"><p class="eyebrow">{e(t['learn_eyebrow'])}</p><h2>{e(t['learn_title'])}</h2></div>
   <div class="nameit">
     <div class="nameit-text">
-      <div class="nameit-brand"><img src="{a}name-it-logo-160.webp" alt="Name It! logo" width="64" height="64"><div><h3 class="nameit-name" lang="en">Name <span class="it">It!</span></h3><p class="nameit-tag">{e(t['nameit_tag'])}</p></div></div>
+      <div class="nameit-brand"><img src="{a}name-it-logo-160.webp" alt="{e(t['nameit_logo_alt'])}" width="64" height="64"><div><h3 class="nameit-name" lang="en">Name <span class="it">It!</span></h3><p class="nameit-tag">{e(t['nameit_tag'])}</p></div></div>
       <p class="muted">{e(t['nameit_body'])}</p>
       <ul class="ticks">{li(t['nameit_points'])}</ul>
       <a class="btn btn-solid" href="{PAGE_NAMEIT}" rel="noopener">{e(t['visit_nameit'])}</a>
@@ -580,7 +580,7 @@ def body(lang, a, hrefs):
 <footer><div class="wrap">
   <a class="brand" href="#top"><img src="{a}logo-160.webp" alt="" width="28" height="28">Elikianet</a>
   <span>{e(t['footer_tag'])} © 2026 Elikianet. {e(t['rights'])}</span>
-  <nav aria-label="Legal"><a href="{APP_URL}/privacy">{e(t['privacy'])}</a><a href="{APP_URL}/terms">{e(t['terms'])}</a></nav>
+  <nav aria-label="{e(t['aria_legal'])}"><a href="{APP_URL}/privacy">{e(t['privacy'])}</a><a href="{APP_URL}/terms">{e(t['terms'])}</a></nav>
 </div></footer>
 <script>{SCRIPT}</script>"""
 
