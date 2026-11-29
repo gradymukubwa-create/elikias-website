@@ -86,7 +86,7 @@
   "learn_eyebrow": "Învățare",
   "learn_title": "Gândit și pentru studenți.",
   "nameit_tag": "Vezi. Știi. Numește.",
-  "nameit_body": "Name It! este jocul nostru educativ pentru studenții la farmacie, medicină și științele sănătății. O structură se luminează, iar tu îi spui numele. Începe cu oasele scheletului în 2D și 3D, apoi întrece-te cu colegii în concursuri prietenoase.",
+  "nameit_body": "Name It! este jocul nostru educativ pentru studenții din domeniul sănătății. O structură se luminează, iar tu îi spui numele. Începe cu oasele scheletului în 2D și 3D, apoi întrece-te cu colegii în concursuri prietenoase.",
   "nameit_points": [
     "Învață pas cu pas: cunoaște, copiază, indiciu, amintește-ți, test",
     "Răspunde scriind, alegând sau vorbind",
@@ -95,6 +95,7 @@
   "nameit_caption": "Name It! în acțiune, înregistrat în Elikianet.",
   "video_note": "Video · 30 de secunde · 1 MB",
   "tap_sound": "Atinge pentru sunet",
+  "tap_silence": "Atinge pentru liniște",
   "learn_items": [
     [
       "Prospecte în limba ta",

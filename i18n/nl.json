@@ -86,7 +86,7 @@
   "learn_eyebrow": "Leren",
   "learn_title": "Ook gemaakt voor studenten.",
   "nameit_tag": "Zie het. Weet het. Benoem het.",
-  "nameit_body": "Name It! is ons leerspel voor studenten farmacie, geneeskunde en gezondheidswetenschappen. Een structuur licht op en jij noemt de naam. Begin met de botten van het skelet in 2D en 3D en neem het daarna op tegen je medestudenten in vriendschappelijke wedstrijden.",
+  "nameit_body": "Name It! is ons leerspel voor studenten in de gezondheidszorg. Een structuur licht op en jij noemt de naam. Begin met de botten van het skelet in 2D en 3D en neem het daarna op tegen je medestudenten in vriendschappelijke wedstrijden.",
   "nameit_points": [
     "Leer stap voor stap: kennismaken, overschrijven, hint, onthouden, toets",
     "Antwoord door te typen, te kiezen of te spreken",
@@ -95,6 +95,7 @@
   "nameit_caption": "Name It! in actie, opgenomen in Elikianet.",
   "video_note": "Video · 30 seconden · 1 MB",
   "tap_sound": "Tik voor geluid",
+  "tap_silence": "Tik voor stilte",
   "learn_items": [
     [
       "Bijsluiters in jouw taal",

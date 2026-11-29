@@ -86,7 +86,7 @@
   "learn_eyebrow": "Nauka",
   "learn_title": "Stworzone także dla studentów.",
   "nameit_tag": "Zobacz. Poznaj. Nazwij.",
-  "nameit_body": "Name It! to nasza gra edukacyjna dla studentów farmacji, medycyny i nauk o zdrowiu. Struktura się podświetla, a ty podajesz jej nazwę. Zacznij od kości szkieletu w 2D i 3D, a potem rywalizuj ze znajomymi z roku w przyjaznych zawodach.",
+  "nameit_body": "Name It! to nasza gra edukacyjna dla studentów w dziedzinie ochrony zdrowia. Struktura się podświetla, a ty podajesz jej nazwę. Zacznij od kości szkieletu w 2D i 3D, a potem rywalizuj ze znajomymi z roku w przyjaznych zawodach.",
   "nameit_points": [
     "Ucz się krok po kroku: poznaj, przepisz, podpowiedź, przypomnij, test",
     "Odpowiadaj, pisząc, wybierając lub mówiąc",
@@ -95,6 +95,7 @@
   "nameit_caption": "Name It! w akcji, nagrane w Elikianet.",
   "video_note": "Wideo · 30 sekund · 1 MB",
   "tap_sound": "Dotknij, aby włączyć dźwięk",
+  "tap_silence": "Dotknij, aby wyciszyć",
   "learn_items": [
     [
       "Ulotki leków w twoim języku",

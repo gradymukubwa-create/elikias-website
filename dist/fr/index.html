@@ -286,11 +286,11 @@ footer a{text-decoration:none}footer a:hover{color:var(--text)}
   <div class="nameit">
     <div class="nameit-text">
       <div class="nameit-brand"><img src="../assets/name-it-logo-160.webp" alt="Name It! logo" width="64" height="64"><div><h3 class="nameit-name" lang="en">Name <span class="it">It!</span></h3><p class="nameit-tag">Voir. Savoir. Nommer.</p></div></div>
-      <p class="muted">Name It! est notre jeu d’apprentissage pour les étudiants en pharmacie, en médecine et dans d’autres domaines de la santé. Une structure s’allume, vous la nommez. Commencez par les os du squelette en 2D et en 3D, puis mesurez-vous à vos camarades dans des compétitions amicales.</p>
+      <p class="muted">Name It! est notre jeu d’apprentissage pour les étudiants dans le domaine de la santé. Une structure s’allume, vous la nommez. Commencez par les os du squelette en 2D et en 3D, puis mesurez-vous à vos camarades dans des compétitions amicales.</p>
       <ul class="ticks"><li>Apprendre pas à pas : découvrir, recopier, indice, rappel, test</li><li>Répondre en tapant, en choisissant ou à voix haute</li><li>Des courses gratuites entre amis et camarades, avec le classement en direct</li></ul>
       <a class="btn btn-solid" href="https://elikianet.com/page/nameit" rel="noopener">Voir la page Name It!</a>
     </div>
-    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="../assets/name-it-poster-fr.webp" width="1280" height="646" aria-label="Name It! en action, enregistré dans Elikianet."><source src="../assets/name-it-demo-fr.mp4" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg>Activer le son</button></div><figcaption>Name It! en action, enregistré dans Elikianet. <span class="note">Vidéo · 30 secondes · 1 Mo</span></figcaption></figure>
+    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="../assets/name-it-poster-fr.webp" width="1280" height="646" aria-label="Name It! en action, enregistré dans Elikianet."><source src="../assets/name-it-demo-fr.mp4" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="Activer le son" data-silence="Couper le son"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>Activer le son</span></button></div><figcaption>Name It! en action, enregistré dans Elikianet. <span class="note">Vidéo · 30 secondes · 1 Mo</span></figcaption></figure>
   </div>
   <ul class="items learn-more"><li><h3>Fiches médicaments dans votre langue</h3><p>Les fiches d’information sur les médicaments se lisent dans la langue que vous comprenez le mieux.</p></li></ul>
 </div></section>
@@ -367,16 +367,19 @@ document.querySelectorAll('.copy').forEach(function(b){
     try{navigator.clipboard.writeText(t).then(done,function(){sel(b)})}catch(x){sel(b)}
   });
 });
-// Name It! video: autoplays muted and loops. "Tap for sound" button lets user unmute.
-// Pauses when scrolled away, resumes when back in view.
 (function(){
   var v=document.getElementById('nameit-video');if(!v||!('IntersectionObserver' in window))return;
   var c=navigator.connection||{};if(c.saveData){v.removeAttribute('autoplay');v.preload='none';return}
   var btn=document.getElementById('nameit-sound');
-  showBtn(true);
-  function showBtn(on){if(btn)btn.hidden=!on}
-  if(btn)btn.addEventListener('click',function(){v.muted=false;showBtn(false)});
-  v.addEventListener('volumechange',function(){if(!v.muted)showBtn(false);else showBtn(true)});
+  if(btn){
+    var lblOn=btn.getAttribute('data-sound'),lblOff=btn.getAttribute('data-silence');
+    var svgOn='M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z';
+    var svgOff='M3 9v6h4l5 5V4L7 9H3zm13.83 3L19 9.83 17.17 8l-2.17 2.17L12.83 8 11 9.83 13.17 12 11 14.17l1.83 1.83L15 13.83 17.17 16 19 14.17 16.83 12z';
+    function sync(){var m=v.muted;btn.querySelector('path').setAttribute('d',m?svgOn:svgOff);btn.querySelector('span').textContent=m?lblOn:lblOff;btn.hidden=false}
+    sync();
+    btn.addEventListener('click',function(){v.muted=!v.muted;sync()});
+    v.addEventListener('volumechange',sync);
+  }
   new IntersectionObserver(function(es){es.forEach(function(e){
     if(e.isIntersecting){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}
     else if(!v.paused){v.pause()}

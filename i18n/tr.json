@@ -86,7 +86,7 @@
   "learn_eyebrow": "Öğrenme",
   "learn_title": "Öğrenciler için de tasarlandı.",
   "nameit_tag": "Gör. Bil. Adlandır.",
-  "nameit_body": "Name It!, eczacılık, tıp ve sağlık bilimleri öğrencileri için eğitici oyunumuzdur. Bir yapı parlar, sen de adını söylersin. 2B ve 3B iskelet kemikleriyle başla, sonra arkadaşlarınla dostane yarışmalarda karşı karşıya gel.",
+  "nameit_body": "Name It!, sağlık alanındaki öğrenciler için eğitici oyunumuzdur. Bir yapı parlar, sen de adını söylersin. 2B ve 3B iskelet kemikleriyle başla, sonra arkadaşlarınla dostane yarışmalarda karşı karşıya gel.",
   "nameit_points": [
     "Adım adım öğren: tanı, kopyala, ipucu, hatırla, sınav",
     "Yazarak, seçerek veya konuşarak cevap ver",
@@ -95,6 +95,7 @@
   "nameit_caption": "Elikianet içinde kaydedilmiş Name It! oyunundan bir an.",
   "video_note": "Video · 30 saniye · 1 MB",
   "tap_sound": "Ses için dokun",
+  "tap_silence": "Sessiz için dokun",
   "learn_items": [
     [
       "Kendi dilinde prospektüsler",

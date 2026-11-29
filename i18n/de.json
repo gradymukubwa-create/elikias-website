@@ -86,7 +86,7 @@
   "learn_eyebrow": "Lernen",
   "learn_title": "Auch für Studierende gemacht.",
   "nameit_tag": "Sehen. Wissen. Benennen.",
-  "nameit_body": "Name It! ist unser Lernspiel für Studierende der Pharmazie, Medizin und Gesundheitswissenschaften. Eine Struktur leuchtet auf, und du nennst ihren Namen. Beginne mit den Knochen des Skeletts in 2D und 3D und tritt dann in freundschaftlichen Wettbewerben gegen deine Kommilitonen an.",
+  "nameit_body": "Name It! ist unser Lernspiel für Studierende im Gesundheitsbereich. Eine Struktur leuchtet auf, und du nennst ihren Namen. Beginne mit den Knochen des Skeletts in 2D und 3D und tritt dann in freundschaftlichen Wettbewerben gegen deine Kommilitonen an.",
   "nameit_points": [
     "Schritt für Schritt lernen: kennenlernen, abschreiben, Hinweis, erinnern, Test",
     "Antworte per Tippen, Auswählen oder Sprechen",
@@ -95,6 +95,7 @@
   "nameit_caption": "Name It! im Einsatz, aufgenommen in Elikianet.",
   "video_note": "Video · 30 Sekunden · 1 MB",
   "tap_sound": "Tippen für Ton",
+  "tap_silence": "Tippen für Stille",
   "learn_items": [
     [
       "Beipackzettel in deiner Sprache",

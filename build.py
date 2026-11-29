@@ -327,16 +327,19 @@ document.querySelectorAll('.copy').forEach(function(b){
     try{navigator.clipboard.writeText(t).then(done,function(){sel(b)})}catch(x){sel(b)}
   });
 });
-// Name It! video: autoplays muted and loops. "Tap for sound" button lets user unmute.
-// Pauses when scrolled away, resumes when back in view.
 (function(){
   var v=document.getElementById('nameit-video');if(!v||!('IntersectionObserver' in window))return;
   var c=navigator.connection||{};if(c.saveData){v.removeAttribute('autoplay');v.preload='none';return}
   var btn=document.getElementById('nameit-sound');
-  showBtn(true);
-  function showBtn(on){if(btn)btn.hidden=!on}
-  if(btn)btn.addEventListener('click',function(){v.muted=false;showBtn(false)});
-  v.addEventListener('volumechange',function(){if(!v.muted)showBtn(false);else showBtn(true)});
+  if(btn){
+    var lblOn=btn.getAttribute('data-sound'),lblOff=btn.getAttribute('data-silence');
+    var svgOn='M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z';
+    var svgOff='M3 9v6h4l5 5V4L7 9H3zm13.83 3L19 9.83 17.17 8l-2.17 2.17L12.83 8 11 9.83 13.17 12 11 14.17l1.83 1.83L15 13.83 17.17 16 19 14.17 16.83 12z';
+    function sync(){var m=v.muted;btn.querySelector('path').setAttribute('d',m?svgOn:svgOff);btn.querySelector('span').textContent=m?lblOn:lblOff;btn.hidden=false}
+    sync();
+    btn.addEventListener('click',function(){v.muted=!v.muted;sync()});
+    v.addEventListener('volumechange',sync);
+  }
   new IntersectionObserver(function(es){es.forEach(function(e){
     if(e.isIntersecting){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}
     else if(!v.paused){v.pause()}
@@ -526,7 +529,7 @@ def body(lang, a, hrefs):
       <ul class="ticks">{li(t['nameit_points'])}</ul>
       <a class="btn btn-solid" href="{PAGE_NAMEIT}" rel="noopener">{e(t['visit_nameit'])}</a>
     </div>
-    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="1280" height="646" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg>{e(t['tap_sound'])}</button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
+    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="1280" height="646" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
   </div>
   <ul class="items learn-more">{items(t['learn_items'])}</ul>
 </div></section>
