@@ -124,7 +124,7 @@ p{margin:0}
 /* header */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--ink)}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--ink) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
-.top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.top .wrap{display:flex;align-items:center;gap:24px;height:64px;max-width:82rem}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 1rem/1 var(--display);letter-spacing:.24em;text-transform:uppercase}
 .brand img{width:34px;height:34px}
 .menu{display:flex;gap:16px;margin-inline-start:auto;list-style:none;padding:0;margin-block:0}
@@ -154,7 +154,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn-ghost{color:var(--text);background:transparent}
 .btn-ghost:hover{background:var(--text);color:var(--ink)}
 .top .btn{min-height:38px;padding:0 16px;font-size:.75rem;white-space:nowrap}
-@media (max-width:1180px){.menu{display:none}.top-actions{margin-inline-start:auto}}
+@media (max-width:1240px){.menu{display:none}.top-actions{margin-inline-start:auto}}
 @media (max-width:420px){.top .btn{display:none}}
 
 /* hero */
@@ -243,6 +243,29 @@ a.frame:hover{transform:translateY(-3px)}
 .eco-grid li{display:grid;gap:8px;align-content:start;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--raise)}
 .eco-grid p{color:var(--muted);font-size:.975rem}
 .eco-note{margin-top:28px;color:var(--muted);font-size:.9375rem;max-width:46rem;border-inline-start:2px solid var(--copper);padding-inline-start:16px}
+/* EliSA: navy glow taken from the EliSA T-shirt, copper from the logo */
+.elisa-sec{position:relative;overflow:hidden;background:radial-gradient(55% 60% at 100% 0%,rgba(36,78,160,.30),transparent 70%),radial-gradient(45% 50% at 0% 100%,color-mix(in srgb,var(--copper) 14%,transparent),transparent 70%),var(--ink)}
+.elisa{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px);align-items:center}
+@media (max-width:900px){.elisa{grid-template-columns:1fr}}
+.elisa-text{display:grid;gap:22px;justify-items:start;min-width:0}
+.elisa-brand{display:flex;align-items:center;gap:16px}
+.elisa-brand img{width:72px;height:72px;border-radius:50%;flex:none;background:#fff;box-shadow:0 0 0 3px color-mix(in srgb,var(--copper) 45%,transparent)}
+.elisa-name{font-size:clamp(2.4rem,5vw,3.4rem);line-height:1;letter-spacing:-.03em}
+.elisa-name .sa{background:linear-gradient(180deg,var(--copper-2),var(--copper));-webkit-background-clip:text;background-clip:text;color:transparent}
+.elisa-full{margin-top:6px;font:600 .72rem/1.3 var(--display);letter-spacing:.2em;text-transform:uppercase;color:#9fb6e6}
+.elisa-slogan{font:600 clamp(1.4rem,2.8vw,1.9rem)/1.2 var(--display);letter-spacing:-.02em;text-wrap:balance}
+.elisa-slogan .lead-word{color:var(--copper-2)}
+.elisa-ticks li::before{background:linear-gradient(180deg,var(--copper-2),var(--copper))}
+.elisa-where{display:flex;gap:8px;align-items:flex-start;color:var(--copper-2);font:500 .9375rem/1.4 var(--display)}
+.elisa-where svg{flex:none;margin-top:1px}
+.elisa-shot .frame{display:block;border-color:color-mix(in srgb,#244ea0 50%,var(--line))}
+.pillars{list-style:none;padding:0;margin:clamp(48px,7vw,80px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+@media (max-width:1000px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.pillars{grid-template-columns:1fr}}
+.pillars li{display:grid;gap:10px;align-content:start;padding:24px;border:1px solid var(--line);border-radius:18px;background:color-mix(in srgb,var(--raise) 88%,#244ea0)}
+.pillars p{color:var(--muted);font-size:.975rem}
+.pillar-icon{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2f5fb8,#15336e);color:#fff;box-shadow:0 0 0 3px color-mix(in srgb,#2f5fb8 30%,transparent);margin-bottom:4px}
+.pillar-icon .warm{color:#f6b49a}
 .who-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 @media (max-width:900px){.who-grid{grid-template-columns:1fr}}
 .who-card{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--raise)}
@@ -441,6 +464,20 @@ def video_file(lang):
     return f if os.path.exists(os.path.join(HERE, "src", "assets", f)) else "name-it-demo.mp4"
 
 
+def elisa_image(lang):
+    """EliSA T-shirt artwork in the page's language when one exists (elisa-shirts-<code>.webp)."""
+    return "elisa-shirts" + ("-" + lang if os.path.exists(os.path.join(HERE, "src", "assets", f"elisa-shirts-{lang}.webp")) else "")
+
+
+# The four EliSA pillars, drawn like the round icons on the T-shirt.
+PILLAR_ICONS = [
+    '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="7.5" r="3"/><circle cx="5.5" cy="9" r="2.3"/><circle cx="18.5" cy="9" r="2.3"/><path d="M6.5 19v-2.2c0-3 2.5-5.3 5.5-5.3s5.5 2.3 5.5 5.3V19z"/><path d="M1.5 18v-1.6c0-2.1 1.7-3.8 3.9-3.8.6 0 1.1.1 1.6.3-.9 1.1-1.5 2.5-1.5 4V18zM22.5 18v-1.6c0-2.1-1.7-3.8-3.9-3.8-.6 0-1.1.1-1.6.3.9 1.1 1.5 2.5 1.5 4V18z"/></g></svg>',
+    '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 6.5C10 5 7 4.6 3 5v13c4-.4 7 0 9 1.5 2-1.5 5-1.9 9-1.5V5c-4-.4-7 0-9 1.5zM12 6.5v13"/></svg>',
+    '<svg class="warm" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 20.5s-8-4.9-8-10.6C4 7 6.1 5 8.6 5c1.5 0 2.7.7 3.4 1.8C12.7 5.7 13.9 5 15.4 5 17.9 5 20 7 20 9.9c0 5.7-8 10.6-8 10.6z"/></svg>',
+    '<svg class="warm" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>',
+]
+
+
 def welcome_shot(lang):
     return shot("shot-welcome", lang)
 
@@ -475,6 +512,9 @@ def body(lang, a, hrefs):
     social = f'<div class="social"><span class="label">{e(t["social_title"])}</span>{social_links}</div>' if social_links else ""
     insta = (f'<div class="insta"><h3>{e(t["insta_title"])}</h3><p class="muted">{e(t["insta_body"])}</p></div>'
              if SHOW_INSTAGRAM_FEED else "")
+    first, _, rest = t["elisa_slogan"].partition(", ")
+    slogan = f'<span class="lead-word">{e(first)},</span> {e(rest)}' if rest else e(first)
+    pillars = "".join(f'<li><span class="pillar-icon">{icon}</span><h3>{e(h)}</h3><p>{e(p)}</p></li>' for icon, (h, p) in zip(PILLAR_ICONS, t["elisa_pillars"]))
     app_host = APP_URL.split("//")[1]
     return f"""<a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top"><div class="wrap">
@@ -541,6 +581,22 @@ def body(lang, a, hrefs):
   </div>
   <ul class="eco-grid">{"".join(f'<li><h3>{e(h)}</h3><p>{e(p)}</p></li>' for h, p in t['eco_items'])}</ul>
   <p class="eco-note">{e(t['eco_note'])}</p>
+</div></section>
+
+<section class="elisa-sec" id="elisa"><div class="wrap">
+  <div class="elisa">
+    <div class="elisa-text">
+      <p class="eyebrow">{e(t['elisa_eyebrow'])} <span class="status">{e(t['elisa_status'])}</span></p>
+      <div class="elisa-brand"><img src="{a}elisa-logo-160.webp" alt="{e(t['elisa_logo_alt'])}" width="72" height="72" loading="lazy"><div><h2 class="elisa-name" lang="en">Eli<span class="sa">SA</span></h2><p class="elisa-full" lang="en">{e(t['elisa_full'])}</p></div></div>
+      <p class="elisa-slogan">{slogan}</p>
+      <p class="muted">{e(t['elisa_body'])}</p>
+      <ul class="ticks elisa-ticks">{li(t['elisa_points'])}</ul>
+      <p class="elisa-where"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>{e(t['elisa_where'])}</span></p>
+    </div>
+    <figure class="shot elisa-shot"><a class="frame" href="{a}{elisa_image(lang)}.webp" target="_blank" rel="noopener"><img src="{a}{elisa_image(lang)}-900.webp" srcset="{a}{elisa_image(lang)}-900.webp 900w, {a}{elisa_image(lang)}.webp 1448w" sizes="(max-width:900px) 100vw, 640px" width="1448" height="1086" alt="{e(t['elisa_image_alt'])}" loading="lazy"></a><figcaption>{e(t['elisa_caption'])}</figcaption></figure>
+  </div>
+  <ul class="pillars">{pillars}</ul>
+  <p class="eco-note">{e(t['elisa_note'])}</p>
 </div></section>
 
 <section id="who"><div class="wrap">

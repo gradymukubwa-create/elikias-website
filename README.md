@@ -47,3 +47,7 @@ The site is published in English and French only (`SITE_LANGS` in build.py). Mac
 app languages are started in `i18n/<code>.json` but switched off (owner, Nov 29: add other languages later, after review).
 To publish one, add its code to `SITE_LANGS`; the picker, `/<code>/` page, hreflang and sitemap follow automatically.
 Sign-in screenshot per language: drop `src/assets/shot-welcome-<code>.webp` (1535x814); otherwise the English one is used.
+
+## EliSA section
+
+The EliSA (Elikianet Student Ambassador) section sits after EcoPharm (`#elisa`). Its words are the `elisa_*` keys in `content.py`, summarised from the draft EliSA statutes (Dec 2026). The T-shirt artwork is the owner's mockup: `elisa-shirts.webp` (English) and `elisa-shirts-fr.webp` (French), each with a 900px copy for phones; the round logo `elisa-logo-160.webp` is cut from the same artwork.
