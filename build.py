@@ -78,6 +78,7 @@ PAGE_NAMEIT = APP_URL + "/page/nameit"
 TEAM_LINKS = {                                                      # profile icons under each team member
     "Grady Mukubwa": {"linkedin": "https://www.linkedin.com/in/grady-mukubwa-723194127/", "elikianet": None},  # Elikianet profile hidden for now (owner, 29 Nov): put APP_URL + "/u/grady" back to show the icon
     "Eunice Ngomba": {"linkedin": "https://www.linkedin.com/in/eunice-ngomba-07439a256/", "elikianet": APP_URL + "/u/eunicengomba"},
+    "Sreyashi Elluri": {"linkedin": None, "elikianet": APP_URL + "/u/sreyashielluri"},
 }                              # public Name It! Page in the app
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -396,7 +397,8 @@ def jsonld(t, page_url):
                            "jobTitle": "Local Implementation Manager", "workLocation": "Kinshasa, DR Congo",
                            "sameAs": [u for u in TEAM_LINKS["Eunice Ngomba"].values() if u]},
                           {"@type": "Person", "name": "Sreyashi Elluri",
-                           "jobTitle": "EliSA Officer, UT Dallas, and Name It! Lead", "workLocation": "Dallas, Texas, United States"}],
+                           "jobTitle": "EliSA Officer, UT Dallas, and Name It! Lead", "workLocation": "Dallas, Texas, United States",
+                           "sameAs": [u for u in TEAM_LINKS["Sreyashi Elluri"].values() if u]}],
              "areaServed": ["DR Congo", "United States"],
              "knowsAbout": ["Medicine access", "Pharmacy", "Healthcare professional network", "Health education"],
              "contactPoint": [{"@type": "ContactPoint", "contactType": "customer support",
