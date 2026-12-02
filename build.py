@@ -66,6 +66,7 @@ def load_lang(code):
         assert code in LISTS[k], f"{code}: missing {k}"
     assert code in DIR_LINKS, f"{code}: missing dir_links"
 
+SITE_UPDATED = "2026-12-02"   # date of the last content change; shown to Google in sitemap.xml, update it with each new version
 SITE_URL = os.environ.get("SITE_URL", "https://elikias.com")      # where this website will live
 APP_URL = os.environ.get("APP_URL", "https://elikianet.com")        # the Elikianet app itself
 SOCIAL = {"LinkedIn": "", "Instagram": ""}                          # paste profile links here when ready
@@ -401,7 +402,7 @@ def jsonld(t, page_url):
                            "jobTitle": "EliSA Officer, UT Dallas, and Name It! Lead", "workLocation": "Dallas, Texas, United States",
                            "sameAs": [u for u in TEAM_LINKS["Sreyashi Elluri"].values() if u]}],
              "areaServed": ["DR Congo", "United States"],
-             "knowsAbout": ["Medicine access", "Pharmacy", "Healthcare professional network", "Health education"],
+             "knowsAbout": ["Medicine access", "Pharmacy", "Healthcare professional network", "Health education", "EliSA (Elikianet Student Ambassador)", "Student ambassador program"],
              "contactPoint": [{"@type": "ContactPoint", "contactType": "customer support",
                                "email": "support@elikianet.com", "availableLanguage": ["English", "French"]}],
              "sameAs": [u for u in SOCIAL.values() if u] + [APP_URL, PAGE_ELIKIANET]},
@@ -664,7 +665,7 @@ def main():
         open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(full(c, up + "assets/", hrefs))
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE_URL}{page_path(c)}"/>' for c, *_ in LANGS)
-    urls = "".join(f'<url><loc>{SITE_URL}{page_path(c)}</loc><lastmod>2026-11-29</lastmod>{alts}</url>' for c, *_ in LANGS)
+    urls = "".join(f'<url><loc>{SITE_URL}{page_path(c)}</loc><lastmod>{SITE_UPDATED}</lastmod>{alts}</url>' for c, *_ in LANGS)
     open(os.path.join(DIST, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
