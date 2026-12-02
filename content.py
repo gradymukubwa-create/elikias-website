@@ -132,7 +132,7 @@ T = {
         "Digital skills workshops for students, pharmacies, health facilities and communities",
         "Training in leadership, communication and project management, and a closer look at healthcare careers",
     ],
-    "elisa_where": "First university chapters planned in Kinshasa and Lubumbashi.",
+    "elisa_where": "The University of Texas at Dallas is leading the way as EliSA’s first chapter. More will follow, starting with universities in DR Congo.",
     "elisa_pillars": [
         ("Connect", "Build connections and share opportunities with students and professionals in every healthcare field."),
         ("Learn", "Grow in knowledge and professional skills, with mentors who have walked the path before you."),
@@ -162,8 +162,9 @@ T = {
     "team": [
         ("Grady Mukubwa", "Founder", "Pharmacist trained at the University of Kinshasa, where he is a junior lecturer in the Faculty of Pharmaceutical Sciences. A PhD student in Biomedical Engineering at the University of Texas at Dallas, he uses microfluidic technologies to study emerging RNA viruses and to improve the diagnosis of sepsis."),
         ("Eunice Ngomba", "Local Implementation Manager, Kinshasa", "Physicist trained at the University of Kinshasa. She leads the rollout of Elikianet in DR Congo, working with pharmacies, healthcare professionals and institutions."),
+        ("Sreyashi Elluri", "EliSA Officer, UT Dallas, and Name It! Lead", "Senior at the University of Texas at Dallas majoring in Biomedical Engineering with a pre-medicine focus. Her research focuses on microfluidics and organic chemistry. She leads the UT Dallas EliSA chapter and is in charge of the Name It! program."),
     ],
-    "credentials": {"Grady Mukubwa": "Licensed pharmacist · Registered with the CNOP, no. 2418/18"},
+    "credentials": {"Grady Mukubwa": "Licensed pharmacist · Registered with the CNOP, no.\u00a02418/18"},
 
     "on_linkedin": "on LinkedIn", "on_elikianet": "on Elikianet",
     "contact_eyebrow": "Contact",
@@ -278,7 +279,7 @@ T = {
         "Des ateliers de culture numérique destinés aux étudiants, aux pharmacies, aux structures sanitaires et aux communautés",
         "Une formation au leadership, à la communication et à la conduite de projets, ainsi qu’une découverte des métiers de la santé",
     ],
-    "elisa_where": "Premières antennes universitaires prévues à Kinshasa et à Lubumbashi.",
+    "elisa_where": "L’Université du Texas à Dallas ouvre la voie avec la première antenne d’EliSA. D’autres suivront, à commencer par des universités de RD Congo.",
     "elisa_pillars": [
         ("Se connecter", "Créer des liens et partager des opportunités avec des étudiants et des professionnels de toutes les filières de la santé."),
         ("Apprendre", "Développer ses connaissances et ses compétences professionnelles, aujourd’hui pour demain, auprès de mentors expérimentés."),
@@ -292,7 +293,7 @@ T = {
     "who_eyebrow": "Pour qui ?",
     "who_title": "Un seul réseau pour tous les acteurs de la santé.",
     "who_everyone": "Tout le monde",
-    "who_everyone_body": "Toute personne à la recherche d’un médicament peut créer un compte standard pour interroger les pharmacies et suivre les professionnels et les établissements de santé en qui elle a confiance.",
+    "who_everyone_body": "Toute personne à la recherche d’un médicament peut créer un compte standard pour effectuer des recherches auprès des pharmacies et suivre les professionnels et établissements de santé en qui elle a confiance.",
     "who_pro": "Professionnels de santé",
     "who_stu": "Étudiants",
     "who_inst": "Établissements",
@@ -308,8 +309,9 @@ T = {
     "team": [
         ("Grady Mukubwa", "Fondateur", "Pharmacien formé à l’Université de Kinshasa, où il est assistant à la Faculté des sciences pharmaceutiques. Doctorant en génie biomédical à l’Université du Texas à Dallas, il recourt aux technologies microfluidiques pour étudier les virus à ARN émergents et améliorer le diagnostic du sepsis."),
         ("Eunice Ngomba", "Responsable de la mise en œuvre locale, Kinshasa", "Physicienne formée à l’Université de Kinshasa, elle dirige le déploiement d’Elikianet en RD Congo auprès des pharmacies, des professionnels de santé et des établissements."),
+        ("Sreyashi Elluri", "Responsable EliSA à UT Dallas et du programme Name It!", "Étudiante en dernière année de génie biomédical, avec une orientation prémédicale, à l’Université du Texas à Dallas. Ses recherches portent sur la microfluidique et la chimie organique. Elle dirige l’antenne EliSA de UT Dallas et a la charge du programme Name It!"),
     ],
-    "credentials": {"Grady Mukubwa": "Pharmacien agréé · Inscrit au CNOP sous le n° 2418/18"},
+    "credentials": {"Grady Mukubwa": "Pharmacien agréé · Inscrit au CNOP sous le n°\u00a02418/18"},
 
     "on_linkedin": "sur LinkedIn", "on_elikianet": "sur Elikianet",
     "contact_eyebrow": "Contact",

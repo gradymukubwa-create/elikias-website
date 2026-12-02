@@ -76,7 +76,7 @@ SHOW_INSTAGRAM_FEED = False
 PAGE_ELIKIANET = APP_URL + "/page/elikianet"                        # public Elikianet Page in the app
 PAGE_NAMEIT = APP_URL + "/page/nameit"
 TEAM_LINKS = {                                                      # profile icons under each team member
-    "Grady Mukubwa": {"linkedin": "https://www.linkedin.com/in/grady-mukubwa-723194127/", "elikianet": APP_URL + "/u/grady"},
+    "Grady Mukubwa": {"linkedin": "https://www.linkedin.com/in/grady-mukubwa-723194127/", "elikianet": None},  # Elikianet profile hidden for now (owner, 29 Nov): put APP_URL + "/u/grady" back to show the icon
     "Eunice Ngomba": {"linkedin": "https://www.linkedin.com/in/eunice-ngomba-07439a256/", "elikianet": APP_URL + "/u/eunicengomba"},
 }                              # public Name It! Page in the app
 
@@ -155,7 +155,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn-ghost:hover{background:var(--text);color:var(--ink)}
 .top .btn{min-height:38px;padding:0 16px;font-size:.75rem;white-space:nowrap}
 @media (max-width:1240px){.menu{display:none}.top-actions{margin-inline-start:auto}}
-@media (max-width:420px){.top .btn{display:none}}
+@media (max-width:520px){.top .btn{display:none}}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding-block:clamp(56px,10vw,120px) 0}
@@ -288,9 +288,9 @@ a.frame:hover{transform:translateY(-3px)}
 .person .role+p{color:var(--muted);font-size:.975rem}
 .person-side{display:grid;justify-items:center;gap:14px;width:150px}
 .person-main{min-width:0}
-.cred{display:flex;flex-direction:column;align-items:center;gap:6px;margin:0;padding:10px 12px;width:100%;border-radius:14px;border:1px solid color-mix(in srgb,var(--copper) 55%,transparent);background:color-mix(in srgb,var(--copper) 8%,transparent);color:var(--copper-2);font:500 .75rem/1.3 var(--display);letter-spacing:.02em;text-align:center}
+.cred{box-sizing:border-box;max-width:100%;display:flex;flex-direction:column;align-items:center;gap:6px;margin:0;padding:10px 12px;width:100%;border-radius:14px;border:1px solid color-mix(in srgb,var(--copper) 55%,transparent);background:color-mix(in srgb,var(--copper) 8%,transparent);color:var(--copper-2);font:500 .75rem/1.3 var(--display);letter-spacing:.02em;text-align:center}
 .cred svg{flex:none}
-.cred-line{display:block;white-space:nowrap}
+.cred-line{display:block;max-width:100%;overflow-wrap:anywhere;text-wrap:balance}
 @media (max-width:520px){.person{grid-template-columns:1fr;gap:18px}.person-side{width:150px}}
 .profiles{display:flex;gap:10px;margin-top:16px}
 .prof{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;transition:transform .15s,box-shadow .15s}
@@ -391,10 +391,12 @@ def jsonld(t, page_url):
                          "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "license",
                                            "name": "Registered pharmacist, CNOP no. 2418/18",
                                            "recognizedBy": {"@type": "Organization", "name": "Conseil National de l'Ordre des Pharmaciens (DR Congo)"}},
-                         "sameAs": list(TEAM_LINKS["Grady Mukubwa"].values())},
+                         "sameAs": [u for u in TEAM_LINKS["Grady Mukubwa"].values() if u]},
              "employee": [{"@type": "Person", "name": "Eunice Ngomba",
                            "jobTitle": "Local Implementation Manager", "workLocation": "Kinshasa, DR Congo",
-                           "sameAs": list(TEAM_LINKS["Eunice Ngomba"].values())}],
+                           "sameAs": [u for u in TEAM_LINKS["Eunice Ngomba"].values() if u]},
+                          {"@type": "Person", "name": "Sreyashi Elluri",
+                           "jobTitle": "EliSA Officer, UT Dallas, and Name It! Lead", "workLocation": "Dallas, Texas, United States"}],
              "areaServed": ["DR Congo", "United States"],
              "knowsAbout": ["Medicine access", "Pharmacy", "Healthcare professional network", "Health education"],
              "contactPoint": [{"@type": "ContactPoint", "contactType": "customer support",
@@ -494,7 +496,7 @@ def body(lang, a, hrefs):
               + '</ul></details>')
     nav = "".join(f'<li><a href="#{i}">{e(l)}</a></li>' for i, l in t["nav"])
     where = "".join(f"<tr><td>{e(c)}</td><td>{e(s)}</td></tr>" for c, s in t["where_rows"])
-    photos = {"Grady Mukubwa": "team-grady.webp", "Eunice Ngomba": "team-eunice.webp"}
+    photos = {"Grady Mukubwa": "team-grady.webp", "Eunice Ngomba": "team-eunice.webp", "Sreyashi Elluri": "team-sreyashi.webp"}
     face = lambda n: (f'<img class="avatar" src="{a}{photos[n]}" alt="{e(n)}" width="120" height="120" loading="lazy">' if n in photos
                       else f'<div class="avatar" aria-hidden="true">{initials(n)}</div>')
     shield = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3z"/></svg>')
@@ -503,9 +505,10 @@ def body(lang, a, hrefs):
         p = TEAM_LINKS.get(n)
         if not p: return ""
         li_svg = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>')
-        return (f'<div class="profiles">'
-                f'<a class="prof prof-li" href="{p["linkedin"]}" rel="noopener" target="_blank" aria-label="{e(n)} {e(t["on_linkedin"])}" title="LinkedIn">{li_svg}</a>'
-                f'<a class="prof prof-el" href="{p["elikianet"]}" rel="noopener" target="_blank" aria-label="{e(n)} {e(t["on_elikianet"])}" title="Elikianet"><img src="{a}icon-elikianet.webp" alt="" width="40" height="40"></a></div>')
+        return ('<div class="profiles">'
+                + (f'<a class="prof prof-li" href="{p["linkedin"]}" rel="noopener" target="_blank" aria-label="{e(n)} {e(t["on_linkedin"])}" title="LinkedIn">{li_svg}</a>' if p.get("linkedin") else "")
+                + (f'<a class="prof prof-el" href="{p["elikianet"]}" rel="noopener" target="_blank" aria-label="{e(n)} {e(t["on_elikianet"])}" title="Elikianet"><img src="{a}icon-elikianet.webp" alt="" width="40" height="40"></a>' if p.get("elikianet") else "")
+                + '</div>')
     team = "".join(f'<article class="person"><div class="person-side">{face(n)}{cred(n)}</div><div class="person-main"><h3>{e(n)}</h3><p class="role">{e(r)}</p><p>{e(b)}</p>{profiles(n)}</div></article>' for n, r, b in t["team"])
     mails = "".join(f'<li><span class="who">{e(w)}</span><a href="mailto:{m}">{m}</a><button type="button" class="copy" data-copy="{m}" data-done="{e(t["copied"])}">{e(t["copy"])}</button></li>' for w, m in t["contacts"])
     social_links = "".join(f'<a class="s" href="{e(u)}" rel="noopener">{n}</a>' for n, u in SOCIAL.items() if u)
