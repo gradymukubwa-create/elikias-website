@@ -311,6 +311,7 @@ a.frame:hover{transform:translateY(-3px)}
 .copy:hover{color:var(--text);border-color:var(--muted)}
 .qr{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--raise);display:grid;gap:14px;justify-items:start;align-content:start}
 .qr-code{width:180px;height:180px;border-radius:10px}
+.qr-btn{margin-top:4px}
 .qr .url{font:500 .875rem/1 var(--display);color:var(--copper-2);letter-spacing:.04em}
 .social{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;align-items:center}
 .social .label{font:600 .75rem/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-right:8px}
@@ -520,7 +521,6 @@ def body(lang, a, hrefs):
     first, _, rest = t["elisa_slogan"].partition(", ")
     slogan = f'<span class="lead-word">{e(first)},</span> {e(rest)}' if rest else e(first)
     pillars = "".join(f'<li><span class="pillar-icon">{icon}</span><h3>{e(h)}</h3><p>{e(p)}</p></li>' for icon, (h, p) in zip(PILLAR_ICONS, t["elisa_pillars"]))
-    app_host = APP_URL.split("//")[1]
     return f"""<a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="Elikianet"><img src="{a}logo-160.webp" alt="" width="34" height="34">Elikianet</a>
@@ -630,7 +630,7 @@ def body(lang, a, hrefs):
   <div class="head"><p class="eyebrow">{e(t['contact_eyebrow'])}</p><h2>{e(t['contact_title'])}</h2></div>
   <div class="contact">
     <ul class="mail">{mails}</ul>
-    <div class="qr">{qr_svg(APP_URL)}<h3>{e(t['qr_title'])}</h3><p class="muted">{e(t['qr_body'])}</p><span class="url">{e(app_host)}</span></div>
+    <div class="qr">{qr_svg(APP_URL)}<h3>{e(t['qr_title'])}</h3><p class="muted">{e(t['qr_body'])}</p><a class="btn btn-solid qr-btn" href="{APP_URL}">{e(t['open_app'])}</a></div>
   </div>
   {social}
   <!-- INSTAGRAM FEED: when the account exists, replace this block with the embed (see README). -->
