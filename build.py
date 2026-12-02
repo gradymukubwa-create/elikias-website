@@ -78,7 +78,7 @@ PAGE_NAMEIT = APP_URL + "/page/nameit"
 TEAM_LINKS = {                                                      # profile icons under each team member
     "Grady Mukubwa": {"linkedin": "https://www.linkedin.com/in/grady-mukubwa-723194127/", "elikianet": None},  # Elikianet profile hidden for now (owner, 29 Nov): put APP_URL + "/u/grady" back to show the icon
     "Eunice Ngomba": {"linkedin": "https://www.linkedin.com/in/eunice-ngomba-07439a256/", "elikianet": APP_URL + "/u/eunicengomba"},
-    "Sreyashi Elluri": {"linkedin": None, "elikianet": APP_URL + "/u/sreyashielluri"},
+    "Sreyashi Elluri": {"linkedin": "https://www.linkedin.com/in/sreyashi-elluri-b3273531b/", "elikianet": APP_URL + "/u/sreyashielluri"},
 }                              # public Name It! Page in the app
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -498,7 +498,7 @@ def body(lang, a, hrefs):
               + '</ul></details>')
     nav = "".join(f'<li><a href="#{i}">{e(l)}</a></li>' for i, l in t["nav"])
     where = "".join(f"<tr><td>{e(c)}</td><td>{e(s)}</td></tr>" for c, s in t["where_rows"])
-    photos = {"Grady Mukubwa": "team-grady.webp", "Eunice Ngomba": "team-eunice.webp", "Sreyashi Elluri": "team-sreyashi.webp"}
+    photos = {"Grady Mukubwa": "team-grady.webp", "Eunice Ngomba": "team-eunice.webp", "Sreyashi Elluri": "team-sreyashi-2.webp"}
     face = lambda n: (f'<img class="avatar" src="{a}{photos[n]}" alt="{e(n)}" width="120" height="120" loading="lazy">' if n in photos
                       else f'<div class="avatar" aria-hidden="true">{initials(n)}</div>')
     shield = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3z"/></svg>')
