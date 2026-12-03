@@ -100,7 +100,7 @@ T = {
     "nameit_body": "Name It! is our learning game for students in the healthcare field. An anatomical structure lights up, and you name it. Start with the bones of the human skeleton, in 2D and 3D, then race your classmates in friendly competitions.",
     "nameit_points": ["Learn in five steps: discover, copy, follow the hints, recall, then test yourself", "Answer by typing, by choosing from a list or out loud", "Free races with friends and classmates, with live rankings"],
     "nameit_caption": "Name It! in action, recorded inside Elikianet.",
-    "video_note": "Video · 30 seconds · 1 MB",
+    "video_note": "Video · 39 seconds · 1.4 MB",
     "tap_sound": "Tap for sound",
     "tap_silence": "Tap to mute",
     "learn_items": [

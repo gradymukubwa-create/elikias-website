@@ -230,7 +230,7 @@ a.frame:hover{transform:translateY(-3px)}
 .video-shot .frame{background:#05070d;position:relative}
 .sound-btn{position:absolute;top:12px;inset-inline-end:12px;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--text);color:var(--ink);font:600 .8125rem/1 var(--display);letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 24px -8px rgba(0,0,0,.8)}
 .sound-btn:hover{background:var(--copper-2)}
-.video-shot video{display:block;width:100%;height:auto;aspect-ratio:1280/646;background:#05070d}
+.video-shot video{display:block;width:100%;height:auto;background:#05070d}
 .shot figcaption .note{display:inline-block;margin-inline-start:6px;opacity:.75}
 .learn-more{margin-top:clamp(48px,7vw,80px);max-width:40rem}
 
@@ -470,6 +470,10 @@ def video_file(lang):
     return f if os.path.exists(os.path.join(HERE, "src", "assets", f)) else "name-it-demo.mp4"
 
 
+# Width and height of each Name It! video (they can differ: the English one is 16:9, the French 1280x646).
+VIDEO_SIZE = {"name-it-demo.mp4": (1280, 720), "name-it-demo-fr.mp4": (1280, 646)}
+
+
 def elisa_image(lang):
     """EliSA T-shirt artwork in the page's language when one exists (elisa-shirts-<code>.webp)."""
     return "elisa-shirts" + ("-" + lang if os.path.exists(os.path.join(HERE, "src", "assets", f"elisa-shirts-{lang}.webp")) else "")
@@ -575,7 +579,7 @@ def body(lang, a, hrefs):
       <ul class="ticks">{li(t['nameit_points'])}</ul>
       <a class="btn btn-solid" href="{PAGE_NAMEIT}" rel="noopener">{e(t['visit_nameit'])}</a>
     </div>
-    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="1280" height="646" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
+    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="{VIDEO_SIZE[video_file(lang)][0]}" height="{VIDEO_SIZE[video_file(lang)][1]}" style="aspect-ratio:{VIDEO_SIZE[video_file(lang)][0]}/{VIDEO_SIZE[video_file(lang)][1]}" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
   </div>
   <ul class="items learn-more">{items(t['learn_items'])}</ul>
 </div></section>
