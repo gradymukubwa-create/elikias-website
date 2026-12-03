@@ -5,7 +5,7 @@
 
 Change the two addresses below when the domain is decided.
 """
-import html, json, os, shutil
+import hashlib, html, json, os, shutil
 import qrcode
 from content import T, PROFESSIONALS, STUDENTS, INSTITUTIONS
 
@@ -470,6 +470,14 @@ def video_file(lang):
     return f if os.path.exists(os.path.join(HERE, "src", "assets", f)) else "name-it-demo.mp4"
 
 
+def ver(name):
+    """'?v=' + a short fingerprint of src/assets/<name>. Files under /assets/ are cached for a year
+    (dist/_headers), so a replaced file with the same name would keep showing the old one; the
+    fingerprint changes whenever the file does, which makes browsers and Cloudflare fetch the new one."""
+    with open(os.path.join(HERE, "src", "assets", name), "rb") as fh:
+        return "?v=" + hashlib.md5(fh.read()).hexdigest()[:8]
+
+
 # Width and height of each Name It! video (they can differ: the English one is 16:9, the French 1280x646).
 VIDEO_SIZE = {"name-it-demo.mp4": (1280, 720), "name-it-demo-fr.mp4": (1280, 646)}
 
@@ -579,7 +587,7 @@ def body(lang, a, hrefs):
       <ul class="ticks">{li(t['nameit_points'])}</ul>
       <a class="btn btn-solid" href="{PAGE_NAMEIT}" rel="noopener">{e(t['visit_nameit'])}</a>
     </div>
-    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="{VIDEO_SIZE[video_file(lang)][0]}" height="{VIDEO_SIZE[video_file(lang)][1]}" style="aspect-ratio:{VIDEO_SIZE[video_file(lang)][0]}/{VIDEO_SIZE[video_file(lang)][1]}" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
+    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}{ver(shot("name-it-poster", lang))}" width="{VIDEO_SIZE[video_file(lang)][0]}" height="{VIDEO_SIZE[video_file(lang)][1]}" style="aspect-ratio:{VIDEO_SIZE[video_file(lang)][0]}/{VIDEO_SIZE[video_file(lang)][1]}" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}{ver(video_file(lang))}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
   </div>
   <ul class="items learn-more">{items(t['learn_items'])}</ul>
 </div></section>
