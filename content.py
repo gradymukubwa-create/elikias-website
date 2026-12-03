@@ -100,7 +100,7 @@ T = {
     "nameit_body": "Name It! is our learning game for students in the healthcare field. A bone lights up, a drug structure appears, a mechanism waits for its name: you name it. Anatomy is explored in 2D and 3D, from the skeleton, muscles and nervous system to the heart, the organs and the senses. Pharmacology covers the main drug classes and how they work, across seven body systems. Then race your classmates in friendly competitions.",
     "nameit_points": ["299 modules to play today: 51 in anatomy, 247 in pharmacology and a first one in immunology", "Coming next: more immunology, then biochemistry, histology, pathology, microbiology, embryology and physiology", "Learn in five steps: discover, copy, follow the hints, recall, then test yourself", "Answer by typing, by choosing from a list or out loud", "Free races with friends and classmates, with live rankings"],
     "nameit_caption": "Name It! in action, recorded inside Elikianet.",
-    "video_note": "Video · 39 seconds · 1.4 MB",
+    "video_note": "Video · 39 seconds · 1.8 MB",
     "tap_sound": "Tap for sound",
     "tap_silence": "Tap to mute",
     "learn_items": [
