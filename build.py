@@ -478,8 +478,8 @@ def ver(name):
         return "?v=" + hashlib.md5(fh.read()).hexdigest()[:8]
 
 
-# Width and height of each Name It! video (they can differ: the English one is 16:9, the French 1280x646).
-VIDEO_SIZE = {"name-it-demo.mp4": (1280, 720), "name-it-demo-fr.mp4": (1280, 646)}
+# Width and height of each Name It! video (a language copy, name-it-demo-<code>.mp4, needs its own entry).
+VIDEO_SIZE = {"name-it-demo.mp4": (1280, 720)}
 
 
 def elisa_image(lang):
