@@ -66,6 +66,7 @@ def load_lang(code):
         assert code in LISTS[k], f"{code}: missing {k}"
     assert code in DIR_LINKS, f"{code}: missing dir_links"
 
+SITE_UPDATED = "2026-12-02"   # date of the last content change; shown to Google in sitemap.xml, update it with each new version
 SITE_URL = os.environ.get("SITE_URL", "https://elikias.com")      # where this website will live
 APP_URL = os.environ.get("APP_URL", "https://elikianet.com")        # the Elikianet app itself
 SOCIAL = {"LinkedIn": "", "Instagram": ""}                          # paste profile links here when ready
@@ -78,7 +79,7 @@ PAGE_NAMEIT = APP_URL + "/page/nameit"
 TEAM_LINKS = {                                                      # profile icons under each team member
     "Grady Mukubwa": {"linkedin": "https://www.linkedin.com/in/grady-mukubwa-723194127/", "elikianet": None},  # Elikianet profile hidden for now (owner, 29 Nov): put APP_URL + "/u/grady" back to show the icon
     "Eunice Ngomba": {"linkedin": "https://www.linkedin.com/in/eunice-ngomba-07439a256/", "elikianet": APP_URL + "/u/eunicengomba"},
-    "Sreyashi Elluri": {"linkedin": None, "elikianet": APP_URL + "/u/sreyashielluri"},
+    "Sreyashi Elluri": {"linkedin": "https://www.linkedin.com/in/sreyashi-elluri-b3273531b/", "elikianet": APP_URL + "/u/sreyashielluri"},
 }                              # public Name It! Page in the app
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -229,7 +230,7 @@ a.frame:hover{transform:translateY(-3px)}
 .video-shot .frame{background:#05070d;position:relative}
 .sound-btn{position:absolute;top:12px;inset-inline-end:12px;display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border-radius:999px;border:0;background:var(--text);color:var(--ink);font:600 .8125rem/1 var(--display);letter-spacing:.04em;cursor:pointer;box-shadow:0 8px 24px -8px rgba(0,0,0,.8)}
 .sound-btn:hover{background:var(--copper-2)}
-.video-shot video{display:block;width:100%;height:auto;aspect-ratio:1280/646;background:#05070d}
+.video-shot video{display:block;width:100%;height:auto;background:#05070d}
 .shot figcaption .note{display:inline-block;margin-inline-start:6px;opacity:.75}
 .learn-more{margin-top:clamp(48px,7vw,80px);max-width:40rem}
 
@@ -311,6 +312,7 @@ a.frame:hover{transform:translateY(-3px)}
 .copy:hover{color:var(--text);border-color:var(--muted)}
 .qr{border:1px solid var(--line);border-radius:18px;padding:28px;background:var(--raise);display:grid;gap:14px;justify-items:start;align-content:start}
 .qr-code{width:180px;height:180px;border-radius:10px}
+.qr-btn{margin-top:4px}
 .qr .url{font:500 .875rem/1 var(--display);color:var(--copper-2);letter-spacing:.04em}
 .social{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;align-items:center}
 .social .label{font:600 .75rem/1 var(--display);letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-right:8px}
@@ -400,7 +402,7 @@ def jsonld(t, page_url):
                            "jobTitle": "EliSA Officer, UT Dallas, and Name It! Lead", "workLocation": "Dallas, Texas, United States",
                            "sameAs": [u for u in TEAM_LINKS["Sreyashi Elluri"].values() if u]}],
              "areaServed": ["DR Congo", "United States"],
-             "knowsAbout": ["Medicine access", "Pharmacy", "Healthcare professional network", "Health education"],
+             "knowsAbout": ["Medicine access", "Pharmacy", "Healthcare professional network", "Health education", "EliSA (Elikianet Student Ambassador)", "Student ambassador program"],
              "contactPoint": [{"@type": "ContactPoint", "contactType": "customer support",
                                "email": "support@elikianet.com", "availableLanguage": ["English", "French"]}],
              "sameAs": [u for u in SOCIAL.values() if u] + [APP_URL, PAGE_ELIKIANET]},
@@ -468,6 +470,10 @@ def video_file(lang):
     return f if os.path.exists(os.path.join(HERE, "src", "assets", f)) else "name-it-demo.mp4"
 
 
+# Width and height of each Name It! video (they can differ: the English one is 16:9, the French 1280x646).
+VIDEO_SIZE = {"name-it-demo.mp4": (1280, 720), "name-it-demo-fr.mp4": (1280, 646)}
+
+
 def elisa_image(lang):
     """EliSA T-shirt artwork in the page's language when one exists (elisa-shirts-<code>.webp)."""
     return "elisa-shirts" + ("-" + lang if os.path.exists(os.path.join(HERE, "src", "assets", f"elisa-shirts-{lang}.webp")) else "")
@@ -498,7 +504,7 @@ def body(lang, a, hrefs):
               + '</ul></details>')
     nav = "".join(f'<li><a href="#{i}">{e(l)}</a></li>' for i, l in t["nav"])
     where = "".join(f"<tr><td>{e(c)}</td><td>{e(s)}</td></tr>" for c, s in t["where_rows"])
-    photos = {"Grady Mukubwa": "team-grady.webp", "Eunice Ngomba": "team-eunice.webp", "Sreyashi Elluri": "team-sreyashi.webp"}
+    photos = {"Grady Mukubwa": "team-grady.webp", "Eunice Ngomba": "team-eunice.webp", "Sreyashi Elluri": "team-sreyashi-2.webp"}
     face = lambda n: (f'<img class="avatar" src="{a}{photos[n]}" alt="{e(n)}" width="120" height="120" loading="lazy">' if n in photos
                       else f'<div class="avatar" aria-hidden="true">{initials(n)}</div>')
     shield = ('<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4-6.3 6.3z"/></svg>')
@@ -520,7 +526,6 @@ def body(lang, a, hrefs):
     first, _, rest = t["elisa_slogan"].partition(", ")
     slogan = f'<span class="lead-word">{e(first)},</span> {e(rest)}' if rest else e(first)
     pillars = "".join(f'<li><span class="pillar-icon">{icon}</span><h3>{e(h)}</h3><p>{e(p)}</p></li>' for icon, (h, p) in zip(PILLAR_ICONS, t["elisa_pillars"]))
-    app_host = APP_URL.split("//")[1]
     return f"""<a class="skip" href="#main">{e(t['skip'])}</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="#top" aria-label="Elikianet"><img src="{a}logo-160.webp" alt="" width="34" height="34">Elikianet</a>
@@ -574,7 +579,7 @@ def body(lang, a, hrefs):
       <ul class="ticks">{li(t['nameit_points'])}</ul>
       <a class="btn btn-solid" href="{PAGE_NAMEIT}" rel="noopener">{e(t['visit_nameit'])}</a>
     </div>
-    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="1280" height="646" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
+    <figure class="shot video-shot"><div class="frame"><video id="nameit-video" autoplay muted loop playsinline preload="metadata" poster="{a}{shot("name-it-poster", lang)}" width="{VIDEO_SIZE[video_file(lang)][0]}" height="{VIDEO_SIZE[video_file(lang)][1]}" style="aspect-ratio:{VIDEO_SIZE[video_file(lang)][0]}/{VIDEO_SIZE[video_file(lang)][1]}" aria-label="{e(t['nameit_caption'])}"><source src="{a}{video_file(lang)}" type="video/mp4"></video><button type="button" class="sound-btn" id="nameit-sound" hidden data-sound="{e(t['tap_sound'])}" data-silence="{e(t['tap_silence'])}"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06A9 9 0 0 0 14 3.23z"/></svg><span>{e(t['tap_sound'])}</span></button></div><figcaption>{e(t['nameit_caption'])} <span class="note">{e(t['video_note'])}</span></figcaption></figure>
   </div>
   <ul class="items learn-more">{items(t['learn_items'])}</ul>
 </div></section>
@@ -630,7 +635,7 @@ def body(lang, a, hrefs):
   <div class="head"><p class="eyebrow">{e(t['contact_eyebrow'])}</p><h2>{e(t['contact_title'])}</h2></div>
   <div class="contact">
     <ul class="mail">{mails}</ul>
-    <div class="qr">{qr_svg(APP_URL)}<h3>{e(t['qr_title'])}</h3><p class="muted">{e(t['qr_body'])}</p><span class="url">{e(app_host)}</span></div>
+    <div class="qr">{qr_svg(APP_URL)}<h3>{e(t['qr_title'])}</h3><p class="muted">{e(t['qr_body'])}</p><a class="btn btn-solid qr-btn" href="{APP_URL}">{e(t['open_app'])}</a></div>
   </div>
   {social}
   <!-- INSTAGRAM FEED: when the account exists, replace this block with the embed (see README). -->
@@ -664,7 +669,7 @@ def main():
         open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(full(c, up + "assets/", hrefs))
     open(os.path.join(DIST, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}/sitemap.xml\n")
     alts = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{SITE_URL}{page_path(c)}"/>' for c, *_ in LANGS)
-    urls = "".join(f'<url><loc>{SITE_URL}{page_path(c)}</loc><lastmod>2026-11-29</lastmod>{alts}</url>' for c, *_ in LANGS)
+    urls = "".join(f'<url><loc>{SITE_URL}{page_path(c)}</loc><lastmod>{SITE_UPDATED}</lastmod>{alts}</url>' for c, *_ in LANGS)
     open(os.path.join(DIST, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
