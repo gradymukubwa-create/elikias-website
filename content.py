@@ -247,7 +247,7 @@ T = {
     "nameit_body": "Name It! est notre jeu d’apprentissage destiné aux étudiants des filières de santé. Un os s’illumine, la structure d’un médicament apparaît, un mécanisme attend son nom : à vous de le nommer. L’anatomie s’explore en 2D et en 3D, du squelette, des muscles et du système nerveux jusqu’au cœur, aux organes et aux sens. La pharmacologie couvre les principales classes de médicaments et leur mode d’action, dans sept systèmes de l’organisme. Mesurez-vous ensuite à vos camarades lors de compétitions amicales.",
     "nameit_points": ["299 modules déjà jouables : 51 en anatomie, 247 en pharmacologie et un premier module en immunologie", "Prochainement : de nouveaux modules d’immunologie, puis la biochimie, l’histologie, la pathologie, la microbiologie, l’embryologie et la physiologie", "Apprendre en cinq étapes : découvrir, recopier, s’aider des indices, se souvenir, puis s’évaluer", "Répondre au clavier, en choisissant dans une liste ou à voix haute", "Des courses gratuites entre amis ou camarades de classe, avec classement en direct"],
     "nameit_caption": "Name It! en action, filmé dans Elikianet.",
-    "video_note": "Vidéo · 30 secondes · 1 Mo",
+    "video_note": "Vidéo · 39 secondes · 1,8 Mo",
     "tap_sound": "Activer le son",
     "tap_silence": "Couper le son",
     "learn_items": [
