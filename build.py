@@ -666,6 +666,10 @@ def full(lang, a, hrefs):
 def main():
     shutil.rmtree(DIST, ignore_errors=True)
     shutil.copytree(os.path.join(HERE, "src", "assets"), os.path.join(DIST, "assets"))
+    # World place list for the app's city picker (made by tools/build_places.py; skipped when absent).
+    places = os.path.join(HERE, "places-dist", "v1")
+    if os.path.isdir(places):
+        shutil.copytree(places, os.path.join(DIST, "places", "v1"))
     for c, *_ in LANGS:
         load_lang(c)
     for c, *_ in LANGS:
@@ -682,7 +686,8 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         f'xmlns:xhtml="http://www.w3.org/1999/xhtml">{urls}</urlset>\n')
     open(os.path.join(DIST, "_headers"), "w").write(
-        "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
+        "/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n"
+        "/places/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=604800\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
     # Preview copies for the Claude link: one flat file per language, linking to each other as <code>.html.
     pv = os.environ.get("PREVIEW_DIR")
     if pv:
