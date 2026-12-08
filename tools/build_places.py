@@ -10,8 +10,8 @@ Input (from https://download.geonames.org/export/dump/, CC BY 4.0):
 Output: places-dist/v1/   (copied to dist/places/v1/ by build.py)
   index.json           which countries exist and how each is split
   XX.json              one country's places, or
-  XX-0.json, XX-1.json ...  a big country split into ranges of
-                       two-letter name keys (index.json gives each file's first key)
+  XX-0.json, XX-1.json ...  a big country cut into ranges of search keys
+                       (folded names; index.json gives each file's first key)
 Each place is [geonameid, name, province, population, [other names]].
 
 Only populated places are kept (GeoNames feature class P: cities, towns,
@@ -30,11 +30,11 @@ SPLIT_ABOVE = 600_000        # bytes: bigger countries are split by first letter
 MAX_FILES = 900              # the website itself needs the rest of the 1,000
 MAX_FILE = 24 * 1024 * 1024
 MAX_ALTS = 3
-LETTERS = 'abcdefghijklmnopqrstuvwxyz'
+
 
 def fold(s):
     s = unicodedata.normalize('NFKD', s or '')
-    s = ''.join(c for c in s if not unicodedata.combining(c)).lower()
+    s = ''.join(c for c in s if not unicodedata.category(c).startswith('M')).lower()
     return re.sub(r'[^\w]+', ' ', s, flags=re.UNICODE).strip()
 
 def open_lines(path):
@@ -91,6 +91,7 @@ def main(src, admin1_path):
         if plan is not None:
             target *= 2
         plan = {cc: pack(sorted(rows, key=lambda e: (-e[3], e[1])), target) for cc, rows in by_country.items()}
+        print(f'  files of up to {target} bytes: {count_files(plan)} files', file=sys.stderr)
     files = count_files(plan)
     if files > MAX_FILES:
         sys.exit(f'{files} files: more than Cloudflare drag-and-drop allows with the website ({MAX_FILES})')
@@ -109,52 +110,50 @@ def main(src, admin1_path):
             if len(data.encode()) > MAX_FILE:
                 sys.exit(f'{cc}-{i}.json is too big for Cloudflare ({len(data.encode())} bytes)')
             open(os.path.join(OUT, f'{cc}-{i}.json'), 'w', encoding='utf-8').write(data)
-        # split[i] = the first two-letter key held by file CC-i.json
+        # split[i] = the first search key held by file CC-i.json
         index['countries'][cc] = {'n': len(by_country[cc]), 'split': [first for first, _ in parts]}
     open(os.path.join(OUT, 'index.json'), 'w', encoding='utf-8').write(
         json.dumps(index, ensure_ascii=False, separators=(',', ':')))
     total = sum(len(v) for v in by_country.values())
     print(f'{total} places in {len(by_country)} countries, {files + 1} files of up to {target} bytes in {OUT}')
 
-def key2(s):
-    """Two-character search key: the folded name's first two letters (a-z, else '_')."""
-    f = fold(s).replace(' ', '')
-    return ''.join(c if c in LETTERS else '_' for c in (f + '__')[:2])
+def skey(s):
+    """Search key: the folded name without spaces. Keys are compared by code
+    point, here and in the app (src/lib/placeSearch.js)."""
+    return fold(s).replace(' ', '')
 
 def dump(rows):
     return json.dumps(rows, ensure_ascii=False, separators=(',', ':'))
 
 def pack(rows, target):
-    """One file when small; else consecutive two-letter keys packed into files of about target bytes.
-    A place sits in the file of its name's key and of each other name's key, so any spelling finds it."""
+    """One file when small. Otherwise every spelling of every place (name and
+    other names) is sorted by key and cut into files of about `target` bytes;
+    each file's first key goes in index.json, so the app fetches only the file
+    (or two) whose range holds what the member is typing."""
     whole = dump(rows)
     if len(whole.encode()) <= target:
         return [('', whole)]
-    buckets = defaultdict(list)
-    for e in rows:
-        for k in {key2(e[1])} | {key2(a) for a in (e[4] if len(e) > 4 else [])}:
-            buckets[k].append(e)
-    parts, cur, first, size = [], [], None, 0
-    for k in sorted(buckets):
-        b = buckets[k]
-        bsize = len(dump(b).encode())
-        if cur and size + bsize > target:
-            parts.append((first, dump(dedupe(cur))))
-            cur, first, size = [], None, 0
+    sizes = [len(dump([e]).encode()) for e in rows]
+    pairs = []
+    for i, e in enumerate(rows):
+        for k in {skey(e[1])} | {skey(a) for a in (e[4] if len(e) > 4 else [])}:
+            if k:
+                pairs.append((k, i))
+    pairs.sort()
+    parts, cur, first, size = [], set(), None, 0
+    for k, i in pairs:
+        if cur and size + sizes[i] > target:
+            parts.append((first, cur))
+            cur, first, size = set(), None, 0
         if first is None:
             first = k
-        cur.extend(b); size += bsize
+        if i not in cur:
+            cur.add(i); size += sizes[i]
     if cur:
-        parts.append((first, dump(dedupe(cur))))
-    parts[0] = ('', parts[0][1])   # the first file also takes any key before its own
-    return parts
-
-def dedupe(rows):
-    seen, out = set(), []
-    for e in rows:
-        if e[0] not in seen:
-            seen.add(e[0]); out.append(e)
-    return sorted(out, key=lambda e: (-e[3], e[1]))
+        parts.append((first, cur))
+    out = [(first, dump([rows[i] for i in sorted(idx)])) for first, idx in parts]
+    out[0] = ('', out[0][1])   # the first file also takes any key before its own
+    return out
 
 def count_files(plan):
     return sum(len(p) for p in plan.values())
